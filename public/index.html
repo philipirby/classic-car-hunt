@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Car Hunt</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a64; --line: #e3e1da;
+    --accent: #c2410c; --standout: #b91c1c; --match: #2563eb; --ok: #15803d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151513; --panel: #1f1f1c; --ink: #ecebe6; --muted: #a09e96; --line: #33322e;
+            --accent: #fb923c; --standout: #f87171; --match: #60a5fa; --ok: #4ade80; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); }
+  header { padding: 16px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; border-bottom: 1px solid var(--line); background: var(--panel); }
+  h1 { margin: 0; font-size: 20px; }
+  #meta { color: var(--muted); font-size: 13px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 16px 0; }
+  .chip { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .chip .n { opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+  select.chip { padding-right: 8px; }
+  main { padding: 4px 16px 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+  .card.gone { opacity: .55; }
+  .card h3 { margin: 0; font-size: 16px; }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .price { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .under { font-size: 13px; color: var(--ok); font-weight: 500; margin-left: 6px; }
+  .row { color: var(--muted); font-size: 13px; }
+  .note { font-size: 14px; margin: 4px 0 0; }
+  .flags { font-size: 13px; color: var(--accent); margin: 2px 0 0; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 12px; padding: 1px 8px; border-radius: 999px; color: #fff; font-weight: 600; }
+  .tag.STANDOUT { background: var(--standout); } .tag.MATCH { background: var(--match); }
+  .tag.status { background: var(--muted); }
+  .open { margin-top: auto; padding-top: 8px; font-size: 14px; }
+  .open a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .empty { color: var(--muted); padding: 24px 0; grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Classic Car Hunt</h1>
+  <span id="meta">Restored, drivable 1969 muscle cars · loading…</span>
+</header>
+
+<div class="controls" id="cars" role="toolbar" aria-label="Car"></div>
+<div class="controls" role="toolbar" aria-label="Filters">
+  <button class="chip" id="standoutOnly" aria-pressed="false">Standouts only</button>
+  <button class="chip" id="showGone" aria-pressed="false">Show sold / gone</button>
+  <select class="chip" id="sort" aria-label="Sort">
+    <option value="found">Newest first</option>
+    <option value="price">Lowest price</option>
+    <option value="headroom">Most under ceiling</option>
+  </select>
+</div>
+
+<main id="list"><div class="empty">Loading…</div></main>
+
+<script>
+// Ceilings Philip set on 2026-12-08. Keep in step with agent-spec.md.
+const CEILING = { "Mustang Mach 1": 65000, "Camaro": 65000, "Charger": 65000,
+                  "Corvette Stingray": 40000, "Dart": 40000, "GTO": 40000, "Challenger": 40000 };
+const CARS = Object.keys(CEILING);
+const usd = n => "$" + Math.round(n).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => /^https:\/\//.test(u || "") ? u : "#";
+
+const state = { car: "all", standoutOnly: false, showGone: false, sort: "found" };
+let all = [];
+
+function render() {
+  const live = all.filter(l => state.showGone || !l.status || l.status === "active");
+  // Car chips with live counts
+  const bar = document.getElementById("cars");
+  bar.innerHTML = ["all", ...CARS].map(c => {
+    const n = c === "all" ? live.length : live.filter(l => l.car === c).length;
+    const label = c === "all" ? "All cars" : (c === "Challenger" ? "1970 Challenger" : c);
+    return `<button class="chip" data-car="${esc(c)}" aria-pressed="${state.car === c}">${esc(label)}<span class="n">${n}</span></button>`;
+  }).join("");
+
+  let rows = live.filter(l => (state.car === "all" || l.car === state.car) && (!state.standoutOnly || l.score === "STANDOUT"));
+  const headroom = l => (CEILING[l.car] || 0) - l.price;
+  rows.sort(state.sort === "price" ? (a, b) => a.price - b.price
+          : state.sort === "headroom" ? (a, b) => headroom(b) - headroom(a)
+          : (a, b) => String(b.found).localeCompare(String(a.found)) || (a.score === "STANDOUT" ? -1 : 1));
+
+  const list = document.getElementById("list");
+  if (!rows.length) {
+    list.innerHTML = `<div class="empty">${all.length ? "Nothing matches these filters." : "No matches yet. The search runs every morning at 6:45 AM Pacific."}</div>`;
+    return;
+  }
+  list.innerHTML = rows.map(l => {
+    const gone = l.status && l.status !== "active";
+    const room = headroom(l);
+    const title = l.title || `${l.year} ${l.car}`;
+    return `<article class="card${gone ? " gone" : ""}">
+      <div class="tags"><span class="tag ${esc(l.score)}">${esc(l.score)}</span>${gone ? `<span class="tag status">${esc(l.status)}</span>` : ""}</div>
+      <h3><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(title)}</a></h3>
+      <div><span class="price">${usd(l.price)}</span>${room > 0 ? `<span class="under">${usd(room)} under ceiling</span>` : ""}</div>
+      <div class="row">${esc(l.grade)} · ${esc(l.source)}${l.location ? " · " + esc(l.location) : ""}${l.price_type ? " · " + esc(l.price_type) : ""}</div>
+      ${l.notes ? `<p class="note">${esc(l.notes)}</p>` : ""}
+      ${l.red_flags ? `<p class="flags">⚠ ${esc(l.red_flags)}</p>` : ""}
+      <div class="row">Found ${esc(l.found)}${l.ends ? " · Auction ends " + esc(l.ends) : ""}</div>
+      <div class="open"><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">Open listing on ${esc(l.source)} ↗</a></div>
+    </article>`;
+  }).join("");
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.car) state.car = b.dataset.car;
+  else if (b.id === "standoutOnly") { state.standoutOnly = !state.standoutOnly; b.setAttribute("aria-pressed", state.standoutOnly); }
+  else if (b.id === "showGone") { state.showGone = !state.showGone; b.setAttribute("aria-pressed", state.showGone); }
+  render();
+});
+document.getElementById("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+
+fetch("/listings.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  all = d.listings || [];
+  const when = d.updated ? new Date(d.updated).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" }) : "not yet";
+  document.getElementById("meta").textContent = `Restored, drivable 1969 muscle cars · ${all.length} found · last search ${when}`;
+  render();
+}).catch(() => { document.getElementById("list").innerHTML = '<div class="empty">Could not load listings.</div>'; });
+</script>
+</body>
+</html>
