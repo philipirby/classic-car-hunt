@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Classic Car Hunt</title>
+<title>Vehicle Hunt</title>
 <style>
   :root {
     --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a64; --line: #e3e1da;
@@ -45,8 +45,8 @@
 </head>
 <body>
 <header>
-  <h1>Classic Car Hunt</h1>
-  <span id="meta">Restored, drivable 1969 muscle cars · loading…</span>
+  <h1>Vehicle Hunt</h1>
+  <span id="meta">Loading…</span>
 </header>
 
 <div class="controls" id="cars" role="toolbar" aria-label="Car"></div>
@@ -63,10 +63,10 @@
 <main id="list"><div class="empty">Loading…</div></main>
 
 <script>
-// Ceilings Philip set on 2026-12-08. Keep in step with agent-spec.md.
-const CEILING = { "Mustang Mach 1": 65000, "Camaro": 65000, "Charger": 65000,
-                  "Corvette Stingray": 40000, "Dart": 40000, "GTO": 40000, "Challenger": 40000 };
-const CARS = Object.keys(CEILING);
+// Searches, labels and ceilings come from searches.json, the same file the daily agent reads.
+let SEARCHES = [];
+const byId = id => SEARCHES.find(s => s.id === id);
+const ceiling = l => byId(l.search)?.ceiling ?? 0;
 const usd = n => "$" + Math.round(n).toLocaleString("en-US");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = u => /^https:\/\//.test(u || "") ? u : "#";
@@ -78,14 +78,17 @@ function render() {
   const live = all.filter(l => state.showGone || !l.status || l.status === "active");
   // Car chips with live counts
   const bar = document.getElementById("cars");
-  bar.innerHTML = ["all", ...CARS].map(c => {
-    const n = c === "all" ? live.length : live.filter(l => l.car === c).length;
-    const label = c === "all" ? "All cars" : (c === "Challenger" ? "1970 Challenger" : c);
-    return `<button class="chip" data-car="${esc(c)}" aria-pressed="${state.car === c}">${esc(label)}<span class="n">${n}</span></button>`;
-  }).join("");
+  // One chip per active search, plus any removed search that still has listings ("Other").
+  const orphans = live.filter(l => !byId(l.search));
+  const chips = [["all", "All", live.length],
+    ...SEARCHES.filter(s => s.active || live.some(l => l.search === s.id))
+      .map(s => [s.id, s.label + (s.active ? "" : " (paused)"), live.filter(l => l.search === s.id).length]),
+    ...(orphans.length ? [["other", "Other", orphans.length]] : [])];
+  bar.innerHTML = chips.map(([id, label, n]) =>
+    `<button class="chip" data-car="${esc(id)}" aria-pressed="${state.car === id}">${esc(label)}<span class="n">${n}</span></button>`).join("");
 
-  let rows = live.filter(l => (state.car === "all" || l.car === state.car) && (!state.standoutOnly || l.score === "STANDOUT"));
-  const headroom = l => (CEILING[l.car] || 0) - l.price;
+  let rows = live.filter(l => (state.car === "all" || l.search === state.car || (state.car === "other" && !byId(l.search))) && (!state.standoutOnly || l.score === "STANDOUT"));
+  const headroom = l => ceiling(l) - l.price;
   rows.sort(state.sort === "price" ? (a, b) => a.price - b.price
           : state.sort === "headroom" ? (a, b) => headroom(b) - headroom(a)
           : (a, b) => String(b.found).localeCompare(String(a.found)) || (a.score === "STANDOUT" ? -1 : 1));
@@ -98,11 +101,11 @@ function render() {
   list.innerHTML = rows.map(l => {
     const gone = l.status && l.status !== "active";
     const room = headroom(l);
-    const title = l.title || `${l.year} ${l.car}`;
+    const title = l.title || `${l.year} ${byId(l.search)?.model ?? ""}`;
     return `<article class="card${gone ? " gone" : ""}">
       <div class="tags"><span class="tag ${esc(l.score)}">${esc(l.score)}</span>${gone ? `<span class="tag status">${esc(l.status)}</span>` : ""}</div>
       <h3><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(title)}</a></h3>
-      <div><span class="price">${usd(l.price)}</span>${room > 0 ? `<span class="under">${usd(room)} under ceiling</span>` : ""}</div>
+      <div><span class="price">${usd(l.price)}</span>${room > 0 ? `<span class="under">${usd(room)} under ${usd(ceiling(l))} ceiling</span>` : ""}</div>
       <div class="row">${esc(l.grade)} · ${esc(l.source)}${l.location ? " · " + esc(l.location) : ""}${l.price_type ? " · " + esc(l.price_type) : ""}</div>
       ${l.notes ? `<p class="note">${esc(l.notes)}</p>` : ""}
       ${l.red_flags ? `<p class="flags">⚠ ${esc(l.red_flags)}</p>` : ""}
@@ -121,10 +124,13 @@ document.addEventListener("click", e => {
 });
 document.getElementById("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
 
-fetch("/listings.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+const getJson = f => fetch(f, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+Promise.all([getJson("/searches.json"), getJson("/listings.json")]).then(([s, d]) => {
+  SEARCHES = s.searches || [];
   all = d.listings || [];
+  const active = SEARCHES.filter(x => x.active).length;
   const when = d.updated ? new Date(d.updated).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" }) : "not yet";
-  document.getElementById("meta").textContent = `Restored, drivable 1969 muscle cars · ${all.length} found · last search ${when}`;
+  document.getElementById("meta").textContent = `${active} active searches · ${all.length} found · last search ${when}`;
   render();
 }).catch(() => { document.getElementById("list").innerHTML = '<div class="empty">Could not load listings.</div>'; });
 </script>

@@ -1,0 +1,18 @@
+# Market comps by search
+Ceilings live in public/searches.json. The daily agent adds a section for each new search.
+Pulled 2026-12-08 from CLASSIC.com market pages, oldcarsdata.com, and auction results. Snapshot samples, not full market. Dealer asks run high; auction hammer prices are the truer signal.
+
+| Car | What the market shows | Under $40k? |
+|---|---|---|
+| 1969 Corvette Stingray | Median ask ~$50k across 21 listings. 5 of 21 at or under $40k ($27.9k to $37k), mostly small-block or mildly modified. | Yes, regularly |
+| 1969 Dodge Dart | 2026 median sale ~$22k (all Darts). A '69 sold at Mecum KC for $33k on Dec 5, 2026. | Yes, easily |
+| 1970 Dodge Challenger (no '69 exists) | 11 recent sales: median $90k. One base car sold $34k (Apr 2026, original, 93k mi). | Rare, base car only |
+| 1969 Pontiac GTO | 4 recent sales: median $75.5k. One convertible sold $33k (Aug 2025). | Occasional |
+| 1969 Mustang Mach 1 | Lowest of 9 asks $65.9k; median ask ~$85k. | Very rare |
+| 1969 Chevy Camaro | Lowest of 20 asks $57.5k; median ask ~$85k. | Very rare; base coupes at auction are the only shot |
+| 1969 Dodge Charger | Recent non-Daytona sales $75k and $110k. | Essentially none restored |
+
+## Notes for the original seven
+- Mach 1 or Camaro under $45k, Charger under $55k: treat as suspicious until photos and description check out (likely project car, clone, or scam).
+
+Sources: classic.com/m/dodge/challenger/year-1970, classic.com/m/ford/mustang/year-1969, classic.com/m/chevrolet/corvette/c3/year-1969, classic.com/m/dodge/charger/year-1969, classic.com/m/pontiac/gto/year-1969, classic.com/m/chevrolet/camaro/1st-gen/year-1969, oldcarsdata.com/dodge/dart/price-history

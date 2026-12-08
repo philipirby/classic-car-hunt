@@ -1,0 +1,15 @@
+{
+  "_about": "The daily search list. The agent hunts every entry with active: true; the site builds its filters and ceilings from this file. Add a vehicle by adding an entry, pause one with active: false, remove one by deleting it.",
+  "defaults": {
+    "condition": "Restored and drivable. Not a project car, parts car, or concours collector piece. Trim and engine do not matter; looks and condition do."
+  },
+  "searches": [
+    { "id": "mach1-69",      "label": "1969 Mustang Mach 1",     "years": [1969], "make": "Ford",      "model": "Mustang Mach 1",    "ceiling": 65000, "active": true, "added": "2026-12-08" },
+    { "id": "corvette-69",   "label": "1969 Corvette Stingray",  "years": [1969], "make": "Chevrolet", "model": "Corvette Stingray", "ceiling": 40000, "active": true, "added": "2026-12-08" },
+    { "id": "charger-69",    "label": "1969 Dodge Charger",      "years": [1969], "make": "Dodge",     "model": "Charger",           "ceiling": 65000, "active": true, "added": "2026-12-08" },
+    { "id": "challenger-70", "label": "1970 Dodge Challenger",   "years": [1970], "make": "Dodge",     "model": "Challenger",        "ceiling": 40000, "active": true, "added": "2026-12-08", "notes": "No 1969 Challenger exists; 1970 was the first year." },
+    { "id": "gto-69",        "label": "1969 Pontiac GTO",        "years": [1969], "make": "Pontiac",   "model": "GTO",               "ceiling": 40000, "active": true, "added": "2026-12-08" },
+    { "id": "dart-69",       "label": "1969 Dodge Dart",         "years": [1969], "make": "Dodge",     "model": "Dart",              "ceiling": 40000, "active": true, "added": "2026-12-08" },
+    { "id": "camaro-69",     "label": "1969 Chevrolet Camaro",   "years": [1969], "make": "Chevrolet", "model": "Camaro",            "ceiling": 65000, "active": true, "added": "2026-12-08" }
+  ]
+}

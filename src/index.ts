@@ -9,8 +9,8 @@ export default {
       return new Response("Forbidden: sign in through Cloudflare Access.", { status: 403 });
     }
     const res = await env.ASSETS.fetch(req);
-    // Never let a browser or edge cache hold a stale copy of the listings.
-    if (new URL(req.url).pathname === "/listings.json") {
+    // Never let a browser or edge cache hold a stale copy of the data files.
+    if (["/listings.json", "/searches.json"].includes(new URL(req.url).pathname)) {
       const out = new Response(res.body, res);
       out.headers.set("cache-control", "no-store");
       return out;

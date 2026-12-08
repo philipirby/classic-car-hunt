@@ -1,24 +1,27 @@
-# classic-car-hunt
+# classic-car-hunt (Vehicle Hunt)
 
-Private tracker for restored, drivable 1969 muscle cars (plus the 1970 Challenger). A daily search agent finds listings and commits them to `public/listings.json`; the site at **cars.irby.org** shows them, each linked to the original posting. Same pattern as gs-tracker: one Cloudflare Worker, static assets, every request checked for a Cloudflare Access token.
+Private vehicle tracker. `public/searches.json` lists what to hunt for; a daily search agent finds listings that fit and commits them to `public/listings.json`; the site at **cars.irby.org** shows them, each linked to the original posting. Same pattern as gs-tracker: one Cloudflare Worker, static assets, every request checked for a Cloudflare Access token.
 
 ## How it works
 
 | Piece | What it does |
 |---|---|
-| Daily agent (Claude scheduled task, 6:45 AM Pacific) | Sweeps BaT, Cars & Bids, Hemmings, ClassicCars.com, eBay Motors, CLASSIC.com, Hagerty, Mecum and Barrett-Jackson. Grades condition, scores against comps, appends new matches to `public/listings.json`, runs `npm run check`, commits to `main`. |
+| Daily agent (Claude scheduled task, 6:45 AM Pacific) | Follows `AGENT.md`: for each active entry in `searches.json`, sweeps the listing sites, grades condition, scores against market comps, appends new matches to `public/listings.json`, runs `npm run check`, commits to `main`. |
 | Deploy | Cloudflare Workers Builds redeploys on every push to `main`, so a new commit is live in about a minute. |
-| Site | `public/index.html`: cards with price, headroom under the ceiling, condition grade, red flags, and a link to the original listing. Filters by car, standouts only, and sold/gone. |
+| Site | `public/index.html`: cards with price, headroom under the ceiling, condition grade, red flags, and a link to the original listing. Filters by search, standouts only, and sold/gone. |
 | Privacy | The Worker refuses any request without a valid Access JWT (`src/access.ts`, shared with gs-tracker). |
 
-## Buy box
+## Adding and removing vehicles
 
-| Car | Ceiling |
-|---|---|
-| 1969 Mustang Mach 1, Camaro, Charger | $65,000 |
-| 1969 Corvette Stingray, Dart, GTO; 1970 Challenger | $40,000 |
+Everything the agent hunts lives in `public/searches.json`. The site builds its filter chips and ceilings from the same file, so one edit changes both.
 
-Restored and drivable. Trim does not matter; looks and condition do. Ceilings live in `public/index.html` (`CEILING`) and in the agent spec.
+- **Add**: a new entry with `id`, `label`, `make`, `model`, `ceiling`, `active: true`, and optionally `years`, `condition` (overrides the default), `notes`, `must_have`, `exclude`. Any vehicle works: trucks, motorcycles, boats.
+- **Pause**: `active: false`. Its past finds stay on the site, marked paused.
+- **Remove**: delete the entry. Its past finds move under "Other".
+
+The easy way: ask Claude in the project ("add a 1972 Ford Bronco under $55k", "drop the Dart"). It edits the file, runs `npm run check`, and commits.
+
+`AGENT.md` holds the daily agent's instructions.
 
 ## listings.json
 
@@ -26,7 +29,7 @@ Restored and drivable. Trim does not matter; looks and condition do. Ceilings li
 {
   "updated": "2026-12-09T14:52:00Z",
   "listings": [{
-    "found": "2026-12-09", "year": 1969, "car": "Corvette Stingray",
+    "found": "2026-12-09", "search": "corvette-69", "year": 1969,
     "title": "1969 Chevrolet Corvette Coupe 350/4-Speed",
     "price": 36900, "price_type": "asking | current bid | sold",
     "source": "ClassicCars.com", "location": "Cadillac, MI",
@@ -37,7 +40,7 @@ Restored and drivable. Trim does not matter; looks and condition do. Ceilings li
 }
 ```
 
-`car` is one of: Mustang Mach 1, Corvette Stingray, Charger, GTO, Dart, Camaro, Challenger. `npm run check` validates the file.
+`search` is the `id` of the entry in `searches.json` it matched. `npm run check` validates both files.
 
 ## First deploy (one time)
 
