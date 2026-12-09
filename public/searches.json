@@ -10,6 +10,7 @@
     { "id": "challenger-70", "label": "1970 Dodge Challenger",   "years": [1970], "make": "Dodge",     "model": "Challenger",        "ceiling": 40000, "active": true, "added": "2026-12-08", "notes": "No 1969 Challenger exists; 1970 was the first year." },
     { "id": "gto-69",        "label": "1969 Pontiac GTO",        "years": [1969], "make": "Pontiac",   "model": "GTO",               "ceiling": 40000, "active": true, "added": "2026-12-08" },
     { "id": "dart-69",       "label": "1969 Dodge Dart",         "years": [1969], "make": "Dodge",     "model": "Dart",              "ceiling": 40000, "active": true, "added": "2026-12-08" },
-    { "id": "camaro-69",     "label": "1969 Chevrolet Camaro",   "years": [1969], "make": "Chevrolet", "model": "Camaro",            "ceiling": 65000, "active": true, "added": "2026-12-08" }
+    { "id": "camaro-69",     "label": "1969 Chevrolet Camaro",   "years": [1969], "make": "Chevrolet", "model": "Camaro",            "ceiling": 65000, "active": true, "added": "2026-12-08" },
+    { "id": "golf-cart-6", "label": "Lifted 6-Seat Golf Cart", "make": "Any", "model": "Golf cart", "ceiling": 10000, "active": true, "added": "2026-12-08", "condition": "New or used, any year, drivable and in good condition. Not a project or parts cart.", "must_have": ["six seats", "lifted", "CarPlay", "independent suspension"] }
   ]
 }
