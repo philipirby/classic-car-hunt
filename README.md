@@ -21,7 +21,7 @@ Everything the agent hunts lives in `public/searches.json`. The site builds its 
 
 The easy way: ask Claude in the project ("add a 1972 Ford Bronco under $55k", "drop the Dart"). It edits the file, runs `npm run check`, and commits.
 
-`AGENT.md` holds the daily agent's instructions.
+`AGENT.md` holds the daily agent's instructions. `alerts.md` covers Bring a Trailer and Hemmings, which block automated reading and come in through saved-search alert emails instead.
 
 ## listings.json
 
