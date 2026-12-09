@@ -1,31 +1,33 @@
 # Email alerts (Bring a Trailer, Hemmings)
 
-Bring a Trailer and Hemmings refuse automated readers, so the daily sweep never sees their listings directly. Both sites email account holders when a new listing matches a saved search. The sweep reads those emails through a mail connector and treats each one as a lead.
+Bring a Trailer and Hemmings refuse automated readers, so the daily sweep never sees their listings directly. Both sites email account holders about new listings. The sweep reads those emails in Philip's Gmail (Gmail connector) and treats each one as a lead. See AGENT.md step 2b.
 
-## Saved searches to create
+## Bring a Trailer (account exists)
 
-One per active search in `public/searches.json`. Keep them in step when a search is added or dropped.
+Daily emails from updates@bringatrailer.com, managed at bringatrailer.com/account/profile/notifications/:
 
-| Search id | Bring a Trailer keyword alert | Hemmings saved search |
+| Subscription | Covers | Status |
 |---|---|---|
-| mustang-69 | 1969 Ford Mustang | Ford Mustang, 1969 to 1969, max $65,000 |
-| camaro-69 | 1969 Chevrolet Camaro | Chevrolet Camaro, 1969 to 1969, max $65,000 |
-| charger-69 | 1969 Dodge Charger | Dodge Charger, 1969 to 1969, max $65,000 |
-| corvette-69 | 1969 Chevrolet Corvette | Chevrolet Corvette, 1969 to 1969, max $40,000 |
-| challenger-70 | 1970 Dodge Challenger | Dodge Challenger, 1970 to 1970, max $40,000 |
-| gto-69 | 1969 Pontiac GTO | Pontiac GTO, 1969 to 1969, max $40,000 |
-| dart-69 | 1969 Dodge Dart | Dodge Dart, 1969 to 1969, max $40,000 |
-| golf-cart-6 | (skip: BaT rarely lists carts) | (skip) |
+| 1960s era: "New Listings from the 1960s on BaT" | every 1969 search (Mustang, Camaro, Charger, Corvette, GTO, Dart) | active |
+| Daily "Yesterday's Results on BaT" | sold prices, used to mark finds sold and refresh comps | active |
+| Dodge Challenger model (or 1970s era) | challenger-70 | to add |
 
-BaT auctions open with a low bid, so a price cap on the alert would hide everything. The sweep applies the ceiling against expected finish instead (see AGENT.md).
+BaT emails carry titles and links, not prices. Auctions open low, so the sweep judges each car on expected finish from comps.md, not the opening bid.
 
-## Mail filter
+When a search is added for a car outside the 1960s, subscribe to that model (or its era) on BaT.
 
-Send the alerts to a label so the sweep reads only them:
+## Hemmings (no account yet)
 
-- Gmail: filter `from:(bringatrailer.com OR hemmings.com)`, apply label `car-alerts`, never send to spam.
-- Other mail: same idea, a folder named `car-alerts`.
+Saved searches with email alerts, one per active car search:
 
-## Connector
+| Search id | Hemmings saved search |
+|---|---|
+| mustang-69 | Ford Mustang, 1969 to 1969, max $65,000 |
+| camaro-69 | Chevrolet Camaro, 1969 to 1969, max $65,000 |
+| charger-69 | Dodge Charger, 1969 to 1969, max $65,000 |
+| corvette-69 | Chevrolet Corvette, 1969 to 1969, max $40,000 |
+| challenger-70 | Dodge Challenger, 1970 to 1970, max $40,000 |
+| gto-69 | Pontiac GTO, 1969 to 1969, max $40,000 |
+| dart-69 | Dodge Dart, 1969 to 1969, max $40,000 |
 
-The scheduled task "Vehicle hunt daily sweep" needs the mail connector attached to it. Without one, the sweep reports "Email alerts: no mail connector" and carries on.
+The golf cart search skips both sites.
