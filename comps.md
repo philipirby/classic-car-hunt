@@ -23,3 +23,4 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Under $10k: EVFMX 6 $9,495 and Blue Cell 6 $9,995 (suspension not stated), both Discovery Golf Cars, FL.
 - Just over: Evolution D5 Maverick 6 / Ranger 6 $11,599 to $11,999 new, $11,495 used 2024; ActivEV Pulse 6P Lifted $13,495 to $13,995.
 - Most have independent front suspension with rear leaf springs. Fees and freight are usually extra.
+- 2026-12-09 second pass (asks, not sales): Verdi Aspen S6 $9,795 new (KSL, 6" lift, CarPlay, IFS + rear leaf); Evolution Forester 6 Plus $11,490 new (OH); Denago Rover XL6 $11,995 new (TX, NV; CarPlay); ActivEV Pulse 6 lifted $13,995 (VA); Bintelli Beyond 6 lifted $14,995 new, 2023 used $12,190 (FL, 734 hrs). True four-wheel independent suspension is rare under $10k; most carts are IFS with rear leaf or coil.
