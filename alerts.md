@@ -10,7 +10,7 @@ Daily emails from updates@bringatrailer.com, managed at bringatrailer.com/accoun
 |---|---|---|
 | 1960s era: "New Listings from the 1960s on BaT" | every 1969 search (Mustang, Camaro, Charger, Corvette, GTO, Dart) | active |
 | Daily "Yesterday's Results on BaT" | sold prices, used to mark finds sold and refresh comps | active |
-| Dodge Challenger model (or 1970s era) | challenger-70 | to add |
+| Model pages: Dodge Challenger (1970-1974), Dodge Charger, Dodge Dart, Ford Mustang 1969-1973 | per-listing emails for those models (Challenger added 2026-12-09) | active |
 
 BaT emails carry titles and links, not prices. Auctions open low, so the sweep judges each car on expected finish from comps.md, not the opening bid.
 
