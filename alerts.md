@@ -16,9 +16,9 @@ BaT emails carry titles and links, not prices. Auctions open low, so the sweep j
 
 When a search is added for a car outside the 1960s, subscribe to that model (or its era) on BaT.
 
-## Hemmings (no account yet)
+## Hemmings (account exists)
 
-Saved searches with email alerts, one per active car search:
+Saved searches with daily email alerts to philip@irby.org, created 2026-12-09, one per active car search (names like "1969 Ford Mustang under $65k"):
 
 | Search id | Hemmings saved search |
 |---|---|
