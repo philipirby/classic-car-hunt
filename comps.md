@@ -16,3 +16,9 @@ Pulled 2026-12-08 from CLASSIC.com market pages, oldcarsdata.com, and auction re
 - Mach 1 or Camaro under $45k, Charger under $55k: treat as suspicious until photos and description check out (likely project car, clone, or scam).
 
 Sources: classic.com/m/dodge/challenger/year-1970, classic.com/m/ford/mustang/year-1969, classic.com/m/chevrolet/corvette/c3/year-1969, classic.com/m/dodge/charger/year-1969, classic.com/m/pontiac/gto/year-1969, classic.com/m/chevrolet/camaro/1st-gen/year-1969, oldcarsdata.com/dodge/dart/price-history
+
+## Lifted 6-seat golf cart (golf-cart-6)
+Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters with CarPlay mostly ask $11,500 to $14,000.
+- Under $10k: EVFMX 6 $9,495 and Blue Cell 6 $9,995 (suspension not stated), both Discovery Golf Cars, FL.
+- Just over: Evolution D5 Maverick 6 / Ranger 6 $11,599 to $11,999 new, $11,495 used 2024; ActivEV Pulse 6P Lifted $13,495 to $13,995.
+- Most have independent front suspension with rear leaf springs. Fees and freight are usually extra.
