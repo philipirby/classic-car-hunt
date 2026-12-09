@@ -4,13 +4,119 @@
     "condition": "Restored and drivable. Not a project car, parts car, or concours collector piece. Trim and engine do not matter; looks and condition do."
   },
   "searches": [
-    { "id": "mustang-69",    "label": "1969 Ford Mustang",       "years": [1969], "make": "Ford",      "model": "Mustang",           "ceiling": 65000, "active": true, "added": "2026-12-08" },
-    { "id": "corvette-69",   "label": "1969 Corvette Stingray",  "years": [1969], "make": "Chevrolet", "model": "Corvette Stingray", "ceiling": 40000, "active": true, "added": "2026-12-08" },
-    { "id": "charger-69",    "label": "1969 Dodge Charger",      "years": [1969], "make": "Dodge",     "model": "Charger",           "ceiling": 65000, "active": true, "added": "2026-12-08" },
-    { "id": "challenger-70", "label": "1970 Dodge Challenger",   "years": [1970], "make": "Dodge",     "model": "Challenger",        "ceiling": 40000, "active": true, "added": "2026-12-08", "notes": "No 1969 Challenger exists; 1970 was the first year." },
-    { "id": "gto-69",        "label": "1969 Pontiac GTO",        "years": [1969], "make": "Pontiac",   "model": "GTO",               "ceiling": 40000, "active": true, "added": "2026-12-08" },
-    { "id": "dart-69",       "label": "1969 Dodge Dart",         "years": [1969], "make": "Dodge",     "model": "Dart",              "ceiling": 40000, "active": true, "added": "2026-12-08" },
-    { "id": "camaro-69",     "label": "1969 Chevrolet Camaro",   "years": [1969], "make": "Chevrolet", "model": "Camaro",            "ceiling": 65000, "active": true, "added": "2026-12-08" },
-    { "id": "golf-cart-6", "label": "Lifted 6-Seat Golf Cart", "make": "Any", "model": "Golf cart", "ceiling": 10000, "active": true, "added": "2026-12-08", "condition": "New or used, any year, drivable and in good condition. Not a project or parts cart.", "must_have": ["six seats", "lifted", "CarPlay", "independent suspension"] }
+    {
+      "id": "mustang-69",
+      "label": "1969 Ford Mustang",
+      "years": [
+        1969
+      ],
+      "make": "Ford",
+      "model": "Mustang",
+      "ceiling": 65000,
+      "active": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "corvette-69",
+      "label": "1969 Corvette Stingray",
+      "years": [
+        1969
+      ],
+      "make": "Chevrolet",
+      "model": "Corvette Stingray",
+      "ceiling": 40000,
+      "active": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "charger-69",
+      "label": "1969 Dodge Charger",
+      "years": [
+        1969
+      ],
+      "make": "Dodge",
+      "model": "Charger",
+      "ceiling": 65000,
+      "active": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "challenger-70",
+      "label": "1970 Dodge Challenger",
+      "years": [
+        1970
+      ],
+      "make": "Dodge",
+      "model": "Challenger",
+      "ceiling": 40000,
+      "active": true,
+      "added": "2026-12-08",
+      "notes": "No 1969 Challenger exists; 1970 was the first year."
+    },
+    {
+      "id": "gto-69",
+      "label": "1969 Pontiac GTO",
+      "years": [
+        1969
+      ],
+      "make": "Pontiac",
+      "model": "GTO",
+      "ceiling": 40000,
+      "active": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "dart-69",
+      "label": "1969 Dodge Dart",
+      "years": [
+        1969
+      ],
+      "make": "Dodge",
+      "model": "Dart",
+      "ceiling": 40000,
+      "active": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "camaro-69",
+      "label": "1969 Chevrolet Camaro",
+      "years": [
+        1969
+      ],
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "ceiling": 65000,
+      "active": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "golf-cart-6",
+      "label": "Lifted 6-Seat Golf Cart",
+      "make": "Any",
+      "model": "Golf cart",
+      "ceiling": 10000,
+      "active": true,
+      "added": "2026-12-08",
+      "condition": "New or used, any year, drivable and in good condition. Not a project or parts cart.",
+      "must_have": [
+        "six seats",
+        "lifted",
+        "CarPlay",
+        "independent suspension"
+      ],
+      "sources": [
+        "GolfCartTrader.com",
+        "eBay Motors (golf carts)",
+        "Facebook Marketplace (public listing pages found via search; never sign in)",
+        "Craigslist (golf carts, via search engine results)",
+        "OfferUp",
+        "KSL Classifieds",
+        "Cars.com and CarGurus (powersports/golf cart listings)",
+        "Brand dealer inventory: Evolution EV, ICON EV, Denago, Bintelli, Advanced EV, Club Car, E-Z-GO, Yamaha",
+        "Multi-brand golf cart dealers (e.g. Discovery Golf Cars, Golf Cart King, Bennett Golf Cars) found via search",
+        "Search phrasings: 'lifted 6 passenger golf cart for sale', '6 seater lifted golf cart', 'lifted golf cart carplay', 'LSV 6 seater lifted'"
+      ],
+      "notes": "New dealer stock counts. Lithium carts with CarPlay screens are common in this price band; check that 'independent suspension' means all four wheels, not front only."
+    }
   ]
 }

@@ -15,7 +15,7 @@ Private vehicle tracker. `public/searches.json` lists what to hunt for; a daily 
 
 Everything the agent hunts lives in `public/searches.json`. The site builds its filter chips and ceilings from the same file, so one edit changes both.
 
-- **Add**: a new entry with `id`, `label`, `make`, `model`, `ceiling`, `active: true`, and optionally `years`, `condition` (overrides the default), `notes`, `must_have`, `exclude`. Any vehicle works: trucks, motorcycles, boats.
+- **Add**: a new entry with `id`, `label`, `make`, `model`, `ceiling`, `active: true`, and optionally `years`, `condition` (overrides the default), `notes`, `must_have`, `exclude`, and `sources` (extra sites to sweep for that vehicle). Any vehicle works: trucks, motorcycles, boats.
 - **Pause**: `active: false`. Its past finds stay on the site, marked paused.
 - **Remove**: delete the entry. Its past finds move under "Other".
 

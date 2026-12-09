@@ -8,7 +8,7 @@ You run once a day as a fresh session. Work in a clone of this repo.
 - `comps.md`: market notes per search. Add a section for any search that has none (5 to 10 recent sold prices, from CLASSIC.com, Hagerty, BaT results, oldcarsdata.com), and refresh a section older than 60 days.
 
 ## 2. Sweep
-For each active search, use WebSearch (standard mode) and WebFetch across: Bring a Trailer, Cars & Bids, Hemmings, ClassicCars.com, eBay Motors, CLASSIC.com listings, Hagerty Marketplace, AutoHunter, and upcoming Mecum and Barrett-Jackson lots. Add sources that fit the vehicle type (for example Cycle Trader for motorcycles). Only listings posted or updated in the last 3 days, or auctions still live.
+For each active search, use WebSearch (standard mode) and WebFetch across: Bring a Trailer, Cars & Bids, Hemmings, ClassicCars.com, eBay Motors, CLASSIC.com listings, Hagerty Marketplace, AutoHunter, and upcoming Mecum and Barrett-Jackson lots. If a search has a `sources` list, sweep every source in it as well (it adds to this list, and those sources are usually the better fit for that vehicle type). Otherwise add sources that fit the vehicle type yourself (for example Cycle Trader for motorcycles). When a site blocks automated reading, fall back to WebSearch results that show the listing's title and price, and note the gap in the report. Only listings posted or updated in the last 3 days, or auctions still live.
 
 ## 3. Grade and score
 - Year must be in `years` if given. Make and model must match. Honor `must_have` and `exclude`.
