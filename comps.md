@@ -24,3 +24,8 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Just over: Evolution D5 Maverick 6 / Ranger 6 $11,599 to $11,999 new, $11,495 used 2024; ActivEV Pulse 6P Lifted $13,495 to $13,995.
 - Most have independent front suspension with rear leaf springs. Fees and freight are usually extra.
 - 2026-12-09 second pass (asks, not sales): Verdi Aspen S6 $9,795 new (KSL, 6" lift, CarPlay, IFS + rear leaf); Evolution Forester 6 Plus $11,490 new (OH); Denago Rover XL6 $11,995 new (TX, NV; CarPlay); ActivEV Pulse 6 lifted $13,995 (VA); Bintelli Beyond 6 lifted $14,995 new, 2023 used $12,190 (FL, 734 hrs). True four-wheel independent suspension is rare under $10k; most carts are IFS with rear leaf or coil.
+- 2026-12-09 third pass, ceiling now $20k (asks): ICON i60LX $13,795 new (NC; CarPlay, IFS + rear leaf); Evolution D5 Ranger 6 Plus $11,595 (MN) and $12,095 (NC); Denago Rover XL6 $11,995 (TX); Atlas 6 lifted $16,995 (no CarPlay); Club Car Onward lifted 6 $17,999 (lead-acid, no CarPlay); E-Z-GO Express 6 lifted $13,624 (leaf front and rear). Typical lifted 6-seater with CarPlay: $11.5k to $14k new, so STANDOUT is under about $9.5k.
+
+## 2026-12-09 ask check (ClassicCars.com)
+- 1969 Camaro: 43 US asks under $50k, mostly $44k to $50k drivers or tributes; under $40k are projects or race cars. The "lowest ask $57.5k" line above is out of date.
+- 1969 Corvette: driver coupes still turning up at $30k to $40k (Morgantown PA, Plainfield IN).
