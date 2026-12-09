@@ -15,8 +15,8 @@ run_worker_first = true   # every request passes the Access check in the Worker
 [vars]
 REQUIRE_ACCESS = "true"
 ACCESS_TEAM_DOMAIN = "dragracelogbook.cloudflareaccess.com"
-# Paste the Access application's Application Audience (AUD) tag here after creating it (see README).
-ACCESS_AUD = ""
+# The Access application's Application Audience (AUD) tag (see README).
+ACCESS_AUD = "c81d7bf339447ed6828d948ab1955fec7fc9594e15242473e569e986722f92b8"
 
 [observability]
 enabled = true
