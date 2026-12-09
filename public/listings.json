@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:35:53Z",
+  "updated": "2026-12-09T14:47:56Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -170,6 +170,57 @@
       "ends": "",
       "status": "active",
       "url": "https://classiccars.com/listings/view/2057755/1969-ford-mustang-for-sale-in-fredericksburg-texas-78624"
+    },
+    {
+      "found": "2026-12-09",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Convertible 302 Automatic Overdrive",
+      "price": 39901,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Largo, FL",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Gulfstream Aqua convertible with black power top; seller calls fit and finish on point; AFR-headed 302, overdrive automatic, A/C, power disc brakes, subframe connectors.",
+      "red_flags": "Restoration not documented. Odometer shows 0. Title status not stated. Dealer disclaims description accuracy. Above the $31.75k convertible comp.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2135566/1969-ford-mustang-for-sale-in-largo-florida-33773"
+    },
+    {
+      "found": "2026-12-09",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Grande S-Code 390 Automatic",
+      "price": 41900,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Cadillac, MI (car at owner's home)",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Grabber Blue Grande hardtop with the 390 4-barrel and C6, power steering and front brakes; seller rates it excellent with a clean title. A similar S-Code coupe sold on Hagerty for $42k in April.",
+      "red_flags": "VIN shown is a placeholder. Odometer shows 0. No restoration history. Car is not at the dealer; viewing by appointment.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2131347/1969-ford-mustang-for-sale-in-cadillac-michigan-49601"
+    },
+    {
+      "found": "2026-12-09",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro Convertible 350 Automatic",
+      "price": 59901,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Largo, FL",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Emerald Green convertible with power top, green bucket-seat interior, 350 V8, power steering and disc brakes; one of the few 1969 Camaro convertibles under $65k.",
+      "red_flags": "Restoration not documented. VIN shown is incomplete. Odometer shows 0. Title status not stated. Dealer disclaims description accuracy.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2131434/1969-chevrolet-camaro-for-sale-in-largo-florida-33773"
     }
   ]
 }
