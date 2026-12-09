@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:33:26Z",
+  "updated": "2026-12-09T00:35:53Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -85,6 +85,91 @@
       "ends": "",
       "status": "active",
       "url": "https://www.discoverygolfcars.com/listing/new-2026-lithium-evfmx-evfmx-6-clearwater-florida-17985/"
+    },
+    {
+      "found": "2026-12-08",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Mach 1 351 Cleveland 4-Speed",
+      "price": 54900,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Seller's home (listed by a Cadillac, MI broker)",
+      "grade": "Older restoration",
+      "score": "STANDOUT",
+      "notes": "Seller says a real Mach 1 with Marti report, restored several years ago, runs and drives well. Most Mach 1s ask $65k and up.",
+      "red_flags": "Custom finish: orange paint sanded to show older layers, then cleared. Placeholder VIN on the listing; verify it.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2120956/1969-ford-mustang-for-sale-in-cadillac-michigan-49601"
+    },
+    {
+      "found": "2026-12-08",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Coupe 347 Stroker Automatic",
+      "price": 29995,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Las Vegas, NV",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Dealer calls it an excellent driver with beautiful paint and interior; A/C, fuel injection, power discs. Near home.",
+      "red_flags": "Modified engine. Restoration history, rust and title not stated.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2135016/1969-ford-mustang-for-sale-in-las-vegas-nevada-89102"
+    },
+    {
+      "found": "2026-12-08",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Convertible M-Code 351 Automatic",
+      "price": 34900,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Hobart, IN",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Freshly painted Candy Apple Red, all new floors and torque boxes, new power top; seller says it drives great.",
+      "red_flags": "Listing VIN is not a real VIN; ask for it and the Marti report. Floor replacement suggests past rust.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2124776/1969-ford-mustang-for-sale-in-hobart-indiana-46342"
+    },
+    {
+      "found": "2026-12-08",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Convertible 302 Automatic",
+      "price": 34999,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Melbourne, FL",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Private seller says straight body, great paint, no rust, rebuilt 302, clear title.",
+      "red_flags": "Price conflict: listed at $34,999 but the description asks $44,900.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/1981236/1969-ford-mustang-for-sale-in-melbourne-florida-32934"
+    },
+    {
+      "found": "2026-12-08",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Convertible 351 Cleveland Automatic",
+      "price": 49500,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Fredericksburg, TX",
+      "grade": "Older restoration",
+      "score": "MATCH",
+      "notes": "Stripped and refinished in a 2006 cosmetic restoration; red with black interior, Wilwood four-wheel discs.",
+      "red_flags": "Not the original engine or color. Rust and title not stated.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2057755/1969-ford-mustang-for-sale-in-fredericksburg-texas-78624"
     }
   ]
 }

@@ -9,6 +9,7 @@ Pulled 2026-12-08 from CLASSIC.com market pages, oldcarsdata.com, and auction re
 | 1970 Dodge Challenger (no '69 exists) | 11 recent sales: median $90k. One base car sold $34k (Apr 2026, original, 93k mi). | Rare, base car only |
 | 1969 Pontiac GTO | 4 recent sales: median $75.5k. One convertible sold $33k (Aug 2025). | Occasional |
 | 1969 Mustang Mach 1 | Lowest of 9 asks $65.9k; median ask ~$85k. | Very rare |
+| 1969 Mustang, not Mach 1 (ceiling $65k) | 2026 sales on CLASSIC.com: fastbacks $19.5k and $38.5k, convertible $31.75k. Small sample. Compare Mach 1s to the Mach 1 row. | Yes, regularly |
 | 1969 Chevy Camaro | Lowest of 20 asks $57.5k; median ask ~$85k. | Very rare; base coupes at auction are the only shot |
 | 1969 Dodge Charger | Recent non-Daytona sales $75k and $110k. | Essentially none restored |
 
