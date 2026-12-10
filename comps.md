@@ -29,3 +29,10 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 ## 2026-12-09 ask check (ClassicCars.com)
 - 1969 Camaro: 43 US asks under $50k, mostly $44k to $50k drivers or tributes; under $40k are projects or race cars. The "lowest ask $57.5k" line above is out of date.
 - 1969 Corvette: driver coupes still turning up at $30k to $40k (Morgantown PA, Plainfield IN).
+
+## 2026-12-10 auction results (BaT email, Hagerty Marketplace, AutoHunter)
+- 1969 Mustang Mach 1 428 CJ Ram-Air 4-speed: sold $76,500 (BaT, Dec 9, 2026).
+- 1969 Mustang coupes on Hagerty Marketplace: S-Code 390 sold $42k (Apr 2026); Grande 390 driver sold $24.6k (Dec 2025); 302 coupe with flaws bid to $11.5k (May 2026).
+- 1969 Camaro restomods: LS3 6-speed coupe bid to $115k on Hagerty (Apr 2026); frame-off 383 stroker coupe bid to $43k on AutoHunter (Mar 2026). Big-power BaT restomod Camaros (540, Gen III 427, twin-turbo LSX listed Dec 7 to 9) are expected to finish above $71.5k, so the sweep skipped them.
+- 1969 Dart Custom hardtop, 500ci restomod: sold $32.1k (Hagerty, Dec 2025).
+- Related BaT results Dec 9: 1968 GTO $48k; 1968 Mustang $45.75k; 1967 Camaro $42.5k; 1968 Camaro bid to $32k.

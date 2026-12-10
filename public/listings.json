@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:05:22Z",
+  "updated": "2026-12-10T14:48:49Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -340,6 +340,23 @@
       "ends": "",
       "status": "active",
       "url": "https://classiccars.com/listings/view/2129216/1969-chevrolet-camaro-for-sale-in-webster-south-dakota-57274"
+    },
+    {
+      "found": "2026-12-10",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS 350 coupe",
+      "price": 60080,
+      "price_type": "asking",
+      "source": "ClassicCars.com (also Hemmings email alert)",
+      "location": "Laguna Beach, CA",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Real Norwood SS350 (L48, TH350 auto), Burgundy with red interior, Magnum 500s, 58.6k believed-original miles, protecto-plate, clean CA title, smog exempt. Dealer: Laguna Classic Cars.",
+      "red_flags": "No restoration history stated; presented as original condition. Near the $65k ceiling; dealer asks for driver '69 Camaros run $44k to $50k.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2136110/1969-chevrolet-camaro-for-sale-in-laguna-beach-california-92651"
     }
   ]
 }
