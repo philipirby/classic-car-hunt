@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:48:49Z",
+  "updated": "2026-12-11T14:47:39Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -357,6 +357,23 @@
       "ends": "",
       "status": "active",
       "url": "https://classiccars.com/listings/view/2136110/1969-chevrolet-camaro-for-sale-in-laguna-beach-california-92651"
+    },
+    {
+      "found": "2026-12-11",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Mach 1 M-Code 351 4-Speed",
+      "price": 0,
+      "price_type": "current bid",
+      "source": "Bring a Trailer (email alert)",
+      "location": "Unknown",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Real Mach 1 with the 351 four-barrel and a 4-speed; opened on BaT Dec 10. Expected finish about $50k to $65k (351 Mach 1s sit well below the $76.5k 428 CJ that sold Dec 9).",
+      "red_flags": "Condition not verified: listing page blocked; read it before bidding. Could finish over the $65k ceiling.",
+      "ends": "2026-12-17 (approx)",
+      "status": "active",
+      "url": "https://bringatrailer.com/listing/1969-ford-mustang-mach-1-207/"
     }
   ]
 }

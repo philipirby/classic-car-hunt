@@ -36,3 +36,10 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - 1969 Camaro restomods: LS3 6-speed coupe bid to $115k on Hagerty (Apr 2026); frame-off 383 stroker coupe bid to $43k on AutoHunter (Mar 2026). Big-power BaT restomod Camaros (540, Gen III 427, twin-turbo LSX listed Dec 7 to 9) are expected to finish above $71.5k, so the sweep skipped them.
 - 1969 Dart Custom hardtop, 500ci restomod: sold $32.1k (Hagerty, Dec 2025).
 - Related BaT results Dec 9: 1968 GTO $48k; 1968 Mustang $45.75k; 1967 Camaro $42.5k; 1968 Camaro bid to $32k.
+
+## 2026-12-11 results (BaT email, Hagerty, AutoHunter)
+- 1969 Dart Swinger 505ci project (Detroit Muscle build): sold $30.7k (BaT, Dec 10, 2026).
+- Related BaT Dec 10: 1968 Camaro coupe 4-speed sold $21.5k; 1964.5 Mustang convertible sold $17.9k.
+- 1969 Camaro 383 convertible restomod sold $62.1k (Hagerty, Jul 2026). 1969 Camaro 396 rotisserie-restored custom coupe sold $53k (AutoHunter, Jun 2026).
+- 1969 Mustang Mach 1 M-Code 351 3-speed, driver with flaws, bid to $32.5k (AutoHunter, Jul 2026).
+- 1969 Corvette L68 427/400 convertible bid to $59.25k (Hagerty, Jul 2026), well over the $40k ceiling.
