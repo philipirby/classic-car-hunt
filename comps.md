@@ -43,3 +43,10 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - 1969 Camaro 383 convertible restomod sold $62.1k (Hagerty, Jul 2026). 1969 Camaro 396 rotisserie-restored custom coupe sold $53k (AutoHunter, Jun 2026).
 - 1969 Mustang Mach 1 M-Code 351 3-speed, driver with flaws, bid to $32.5k (AutoHunter, Jul 2026).
 - 1969 Corvette L68 427/400 convertible bid to $59.25k (Hagerty, Jul 2026), well over the $40k ceiling.
+
+## 2026-12-12 results and asks (BaT email, eBay alerts, CLASSIC.com dealer page)
+- 1969 Dart Custom hardtop 318: bid to $13.5k, no sale (BaT, Dec 11, 2026).
+- 1969 Corvette coupe, 383 swap, 4-speed: bid to $24.5k, no sale (BaT, Dec 11, 2026).
+- 1969 Shelby GT500 convertible: sold $145k (BaT, Dec 11, 2026). Not comparable to a driver Mustang.
+- 1969 Charger R/T and R/T SE at $38.5k to $48.5k (American Steel Classics, Celeste TX, on eBay, ClassicCars.com and CLASSIC.com) are all labeled Project on CLASSIC.com. Same dealer's 1970 Challenger R/T SE ($33.5k) and T/A ($39.5k) are likely projects too. Sub-$50k Chargers from this dealer are not restored cars.
+- eBay 1969 Camaro asks this week: $36.8k (drag car), $39.5k driver, $55k SS tribute, $61k rotisserie SS-style, $63k 396 4-speed.

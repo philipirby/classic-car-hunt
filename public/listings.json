@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:47:39Z",
+  "updated": "2026-12-12T14:50:08Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -374,6 +374,74 @@
       "ends": "2026-12-17 (approx)",
       "status": "active",
       "url": "https://bringatrailer.com/listing/1969-ford-mustang-mach-1-207/"
+    },
+    {
+      "found": "2026-12-12",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro coupe 350/auto, 12-bolt",
+      "price": 39500,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Hickman, NE",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Seller calls it a very solid, presentable driver: red with black interior, 350, automatic, 12-bolt rear, 69.8k miles, 3 owners, clean title, 39 photos and 2 videos. About 18% under the $44k to $50k typical driver ask. Or Best Offer.",
+      "red_flags": "Restoration history not stated; seller description sits behind a link the agent can't read.",
+      "ends": "",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/880198717262"
+    },
+    {
+      "found": "2026-12-12",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS 350 tribute, X11",
+      "price": 54977,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Brookfield, IL",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "X11 car dressed as an SS 350; seller says rust free, 61.6k miles, clean title, 40 photos. Dealer: Castle Motors. Or Best Offer.",
+      "red_flags": "Tribute, not a factory SS. Seller has only 10 ratings. Full description not readable.",
+      "ends": "",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/407427400077"
+    },
+    {
+      "found": "2026-12-12",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS coupe, rotisserie restoration, 4-speed",
+      "price": 61245,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Milwaukie (Portland), OR",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Rotisserie restoration with straight body and show paint, freshly rebuilt 350 with aluminum heads, M21 4-speed, 28k miles, clean title. Dealer: Lot 99 (also $60,995 on its own site).",
+      "red_flags": "SS not documented and heavily modified (restomod parts), so treat as SS-style. Only 24 photos. Near the $65k ceiling.",
+      "ends": "",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/267870234065"
+    },
+    {
+      "found": "2026-12-12",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro convertible 383, 700R4",
+      "price": 8800,
+      "price_type": "current bid",
+      "source": "eBay Motors (email alert)",
+      "location": "Cleves, OH",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Seller says excellent quality car: 383 (375 hp), 700R4 overdrive, power steering and brakes, buckets and console, 7.2k miles, clean title, 39 photos. Reserve not met. Expected finish about $55k to $62k (a 383 convertible restomod sold $62.1k on Hagerty, Jul 2026).",
+      "red_flags": "Reserve not met at $8,800; the real number is the reserve. Restoration history not stated.",
+      "ends": "2026-12-14 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/198861946990"
     }
   ]
 }
