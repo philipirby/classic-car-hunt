@@ -50,3 +50,10 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - 1969 Shelby GT500 convertible: sold $145k (BaT, Dec 11, 2026). Not comparable to a driver Mustang.
 - 1969 Charger R/T and R/T SE at $38.5k to $48.5k (American Steel Classics, Celeste TX, on eBay, ClassicCars.com and CLASSIC.com) are all labeled Project on CLASSIC.com. Same dealer's 1970 Challenger R/T SE ($33.5k) and T/A ($39.5k) are likely projects too. Sub-$50k Chargers from this dealer are not restored cars.
 - eBay 1969 Camaro asks this week: $36.8k (drag car), $39.5k driver, $55k SS tribute, $61k rotisserie SS-style, $63k 396 4-speed.
+
+## 2026-12-13 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- 1969 Mustang coupe 302: bid to $17,250, no sale (BaT, Dec 12, 2026). Drivers with small blocks sit well under the ceiling at auction.
+- 427-powered 1969 Corvette coupe, 4-speed: bid to $48,750, no sale (BaT, Dec 12, 2026). Big-block Corvettes clear the $40k ceiling.
+- 1968 Camaro coupe 327 3-speed, no reserve: sold $25,250 (BaT, Dec 12, 2026). 1968 Mustang coupe: sold $27,060.
+- eBay 1969 Camaro asks this week: $45k (327 3-speed, OK dealer), $57.5k (350 manual, modified), $63.9k (X11 SS350, restored), Gateway auctions opening $40k to $62k with reserves.
+- Scam pattern: eBay dealer "nha_motors" (joined Feb 2026, no feedback, classified ads, NY and SC) listed a 1969 GTO Judge Ram Air III 4-speed at $31.8k and a 1969 Shelby GT350 4-speed at $42.3k. Real ones bring $100k to $200k. Skipped.

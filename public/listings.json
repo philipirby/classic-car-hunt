@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:50:08Z",
+  "updated": "2026-12-13T14:49:30Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -442,6 +442,57 @@
       "ends": "2026-12-14 (approx)",
       "status": "active",
       "url": "https://www.ebay.com/itm/198861946990"
+    },
+    {
+      "found": "2026-12-13",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang Mach 1 fastback, 351 Cleveland 4-speed",
+      "price": 54900,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Cadillac, MI (car at owner's home)",
+      "grade": "Older restoration",
+      "score": "MATCH",
+      "notes": "Restored several years ago with a rebuilt 351C 4-barrel and Top Loader 4-speed; Marty Report verified; seller says it runs, drives and presents very well. Sits in the $50k to $65k range for 351 Mach 1s.",
+      "red_flags": "Deliberate patina finish: older Grabber Orange layers sanded through and cleared, not a fresh paint job. VIN and mileage fields are placeholders; get the real VIN and the Marty Report before going further. Broker listing (Classic Car Deals).",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2138273/1969-ford-mustang-for-sale-in-cadillac-michigan-49601"
+    },
+    {
+      "found": "2026-12-13",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro 454, Hugger Orange, ground-up restoration",
+      "price": 64900,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Cadillac, MI (car at owner's home)",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Seller calls it a high-quality ground-up restoration that presents very well: Hugger Orange with black interior, 454 big block, automatic.",
+      "red_flags": "454 is not a factory 1969 Camaro engine, so this is a swap or tribute. VIN and mileage fields are placeholders. Asking $100 under the $65k ceiling. Broker listing (Classic Car Deals).",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2137650/1969-chevrolet-camaro-for-sale-in-cadillac-michigan-49601"
+    },
+    {
+      "found": "2026-12-13",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS 350 coupe, Dover White, X11",
+      "price": 63900,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Grand Rapids, MI",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "Dealer describes a nicely restored, well-kept X11 SS350 car with restored interior: Dover White with Glacier Blue vinyl top, blue buckets, 350 automatic, power steering, power brakes, 4-wheel discs, 90.7k miles, 40 photos plus video. Dealer: Garage Kept Motors (also on ClassicCars.com #2093135). Or Best Offer.",
+      "red_flags": "SS claim rests on the data plate; verify it. Title shows as unspecified on eBay. Near the $65k ceiling.",
+      "ends": "",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/880200544197"
     }
   ]
 }
