@@ -57,3 +57,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - 1968 Camaro coupe 327 3-speed, no reserve: sold $25,250 (BaT, Dec 12, 2026). 1968 Mustang coupe: sold $27,060.
 - eBay 1969 Camaro asks this week: $45k (327 3-speed, OK dealer), $57.5k (350 manual, modified), $63.9k (X11 SS350, restored), Gateway auctions opening $40k to $62k with reserves.
 - Scam pattern: eBay dealer "nha_motors" (joined Feb 2026, no feedback, classified ads, NY and SC) listed a 1969 GTO Judge Ram Air III 4-speed at $31.8k and a 1969 Shelby GT350 4-speed at $42.3k. Real ones bring $100k to $200k. Skipped.
+
+## 2026-12-14 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- 32-years-owned 1969 Mustang Mach 1 428 Cobra Jet: sold $51,000 (BaT, Dec 13, 2026). With the $76.5k sale on Dec 9, 428 CJ Mach 1s now land on both sides of the $65k ceiling.
+- Gateway Classic Cars Detroit asks $64,000 for a 1969 Mach 1 428 CJ 4-speed (ClassicCars #2117876) while running it on eBay from $38,400 with a reserve.
+- Related BaT Dec 13: 440 1972 Challenger Rallye 4-speed sold $46,601; 1970 Super Bee 440 Six Pack 4-speed bid to $136k.
+- Streetside Classics asks $85,495 for a 502 6-speed 1969 Camaro SS tribute restomod, so its eBay auction from $1,000 will not finish under the ceiling.
+- Classic Auto Mall (Morgantown PA) unrestored 1969 Corvettes: convertible with worn original paint and torn top $32,500; 22.7k-mile numbers-matching coupe with minor flaws $39,900. Unrestored survivors at $32k to $40k, not restored drivers.
+- Dach Apollo 4+2 lifted lithium with CarPlay: $13,980 new (golf-cart-6).
