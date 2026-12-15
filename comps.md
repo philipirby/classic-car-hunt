@@ -65,3 +65,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Streetside Classics asks $85,495 for a 502 6-speed 1969 Camaro SS tribute restomod, so its eBay auction from $1,000 will not finish under the ceiling.
 - Classic Auto Mall (Morgantown PA) unrestored 1969 Corvettes: convertible with worn original paint and torn top $32,500; 22.7k-mile numbers-matching coupe with minor flaws $39,900. Unrestored survivors at $32k to $40k, not restored drivers.
 - Dach Apollo 4+2 lifted lithium with CarPlay: $13,980 new (golf-cart-6).
+
+## 2026-12-15 results and asks (BaT email, eBay alerts, ClassicCars.com, Hemmings alert)
+- BaT Dec 14: twin-turbo LSX 1969 Camaro 6-speed bid to $148k, no sale (restomod, not comparable). 493 Six Pack 1970 Super Bee 4-speed, no reserve: sold $49,751. 1967 Mustang coupe 289, no reserve: sold $20,000.
+- New BaT listing: 1969 Camaro SS 396 convertible Indy Pace Car. Real pace car convertibles bring well over $65k; skipped.
+- Hemmings auction: a 1969 Camaro in Scottsdale sat at $47,500 with three days left (ends Dec 18).
+- GR Auto Gallery (Grand Rapids MI / Plainfield IN) eBay asks: 1969 Corvette convertible 401 4-speed $27.9k, 1969 Corvette 350 $29.9k, 1969 Dart 383 $39.9k. All show all-zero VINs and unspecified titles; recent buyer feedback alleges a VIN/title mismatch.
+- Classic Car Deals (Cadillac MI) added more 1969 Camaros with no condition write-up: X11 $54.9k, SS $59.9k, 396 "family-owned" $54.9k, 396 4-speed "good base" $29.9k. Skipped until the descriptions say restored.
+- Scam pattern: eBay seller "0class-car1" posted sequential classified ads across states (St. Louis, Palm Beach): 1970 Challenger R/T SE 440 4-speed with 1,700 miles at $28.3k, 1969 Camaro convertible at $27.9k, Nova SS at $27.8k. Real R/T SE 4-speeds bring $100k+. Skipped. Same for eBay "eco2022": three 1969 Mustangs "Mach 1 M code" at $10k each with 9,999,999 miles and an 11-digit VIN.
