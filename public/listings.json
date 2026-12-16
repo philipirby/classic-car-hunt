@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:50:14Z",
+  "updated": "2026-12-16T14:50:01Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -57,13 +57,13 @@
       "search": "dart-69",
       "year": 1969,
       "title": "1969 Dodge Dart GTS Tribute 318 Automatic",
-      "price": 33900,
+      "price": 32900,
       "price_type": "asking",
       "source": "ClassicCars.com",
       "location": "Nashville, IL",
       "grade": "Restored driver",
       "score": "MATCH",
-      "notes": "Dealer says excellent paint, super solid body, new interior, runs and drives great.",
+      "notes": "Dealer says excellent paint, super solid body, new interior, runs and drives great. Price cut to $32,900 (was $33,900) as of 2026-12-16.",
       "red_flags": "GTS tribute. Title and restoration history not stated; priced above the usual Dart sale.",
       "ends": "",
       "status": "active",
@@ -710,7 +710,7 @@
       "grade": "Unclear",
       "score": "MATCH",
       "notes": "GR Auto Gallery, Buy It Now $27,900 or Best Offer. Convertible, 401ci V8 (not original), 4-speed manual, blue interior, 50k miles. Low end of the $27.9k to $37k sub-ceiling asks.",
-      "red_flags": "Condition not verified: seller description did not load; read it before buying. VIN is all zeros, title status unspecified. Recent buyer feedback on this dealer alleges a VIN/title mismatch and an undisclosed mechanical defect. $500 deposit.",
+      "red_flags": "Condition not verified: seller description did not load; read it before buying. VIN is all zeros, title status unspecified. Recent buyer feedback on this dealer alleges a VIN/title mismatch and an undisclosed mechanical defect. $500 deposit. Update 2026-12-16: the same car is on ClassicCars.com (#2144723, $28,140 plus fees) with VIN 194679S713604, a 400 crate engine with about 10k miles, and the dealer calling it a well-kept driver, sold as-is.",
       "ends": "2026-12-20 (approx)",
       "status": "active",
       "url": "https://www.ebay.com/itm/147730274064"
@@ -748,6 +748,57 @@
       "ends": "2026-12-21 (approx)",
       "status": "active",
       "url": "https://www.ebay.com/itm/147730203985"
+    },
+    {
+      "found": "2026-12-16",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro coupe, Fathom Green, automatic",
+      "price": 26500,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Los Angeles, CA",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Beverly Hills Car Club, Buy It Now $26,500 or Best Offer, also on Hemmings at the same price (Hemmings alert). Real V8 coupe VIN (124379L506624). Half the $44k to $50k that driver Camaros ask, so it is only worth a look if the condition checks out.",
+      "red_flags": "Condition not verified: seller description did not load, engine not listed, odometer shown as 0, title status unspecified. Price far below comps. Beverly Hills Car Club mostly sells as-is and unrestored cars, so expect a project until photos say otherwise.",
+      "ends": "2026-12-21 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/227664461135"
+    },
+    {
+      "found": "2026-12-16",
+      "search": "charger-69",
+      "year": 1969,
+      "title": "1969 Dodge Charger 383 manual, numbers matching, Galen Govier documented",
+      "price": 1.25,
+      "price_type": "current bid",
+      "source": "eBay Motors (email alert)",
+      "location": "Pompano Beach, FL",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "KDs Auto auction, $1.25 with 2 bids, reserve not met, ends about Dec 25. Real Charger VIN (XP29H9B367922, 383), numbers matching with a Govier report and a 'White Hat Special' package, 68.6k miles, clean title. Restored non-Daytona Chargers have sold for $75k and up, so the reserve is likely near or over the $65k ceiling.",
+      "red_flags": "Condition not verified: seller description did not load. Reserve not met and unknown. $1,500 deposit. Seller rated 4.2 of 5 for accurate descriptions.",
+      "ends": "2026-12-25 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/168929808828"
+    },
+    {
+      "found": "2026-12-16",
+      "search": "challenger-70",
+      "year": 1970,
+      "title": "1970 Dodge Challenger convertible, blue, automatic",
+      "price": 28000,
+      "price_type": "current bid",
+      "source": "eBay Motors (email alert)",
+      "location": "Joliet, IL",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Auction opening at $28,000 with no bids, ends about Dec 22, no reserve mentioned. 87,200 miles, clean title. First Challenger convertible under the $40k ceiling the sweep has found; the only comparable base car sold for $34k.",
+      "red_flags": "Condition not verified: seller description did not load. VIN and engine not listed, so confirm it is a real convertible and not a conversion. $500 deposit.",
+      "ends": "2026-12-22 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/840224267298"
     }
   ]
 }

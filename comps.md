@@ -73,3 +73,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - GR Auto Gallery (Grand Rapids MI / Plainfield IN) eBay asks: 1969 Corvette convertible 401 4-speed $27.9k, 1969 Corvette 350 $29.9k, 1969 Dart 383 $39.9k. All show all-zero VINs and unspecified titles; recent buyer feedback alleges a VIN/title mismatch.
 - Classic Car Deals (Cadillac MI) added more 1969 Camaros with no condition write-up: X11 $54.9k, SS $59.9k, 396 "family-owned" $54.9k, 396 4-speed "good base" $29.9k. Skipped until the descriptions say restored.
 - Scam pattern: eBay seller "0class-car1" posted sequential classified ads across states (St. Louis, Palm Beach): 1970 Challenger R/T SE 440 4-speed with 1,700 miles at $28.3k, 1969 Camaro convertible at $27.9k, Nova SS at $27.8k. Real R/T SE 4-speeds bring $100k+. Skipped. Same for eBay "eco2022": three 1969 Mustangs "Mach 1 M code" at $10k each with 9,999,999 miles and an 11-digit VIN.
+
+## 2026-12-16 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT Dec 15: Gen III 427 1969 Camaro coupe restomod sold $98,000 (not comparable to a driver). 1967 GTO Sport Coupe sold $47,000. 502-powered 1969 Plymouth GTX 5-speed bid to $58,000, no sale.
+- New BaT listings skipped: 582-powered 1969 Camaro coupe 5-speed (big-power restomods finish well over $71.5k) and 1969 Corvette coupe L36 427/390 4-speed (427 coupes bid to $48.75k on Dec 12, over the $40k ceiling).
+- Streetside Classics' supercharged 6.4 Hemi 1969 Charger restomod opens on eBay at $44,849 with a reserve; the same car asked $137,995 in Jan 2025. Skipped.
+- Beverly Hills Car Club lists a 1969 Camaro coupe at $26,500 on eBay and Hemmings, half of driver asks. Treat as an as-is car until photos show otherwise.
+- Classic Car Deals (Cadillac MI) keeps adding 1969 Mustangs and Camaros with placeholder VINs and no condition write-up (Mustang $44.9k, Mustangs $14.9k to $15k, Camaro drag car $44.9k, Dart Swinger 340 $39.9k). Still skipped.
+- Red Line Muscle Cars (Wilson OK) relisted its 327 3-speed 1969 Camaro coupe at $45,000 on eBay; no description.
