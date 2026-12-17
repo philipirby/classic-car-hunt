@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:50:01Z",
+  "updated": "2026-12-17T14:48:54Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -799,6 +799,57 @@
       "ends": "2026-12-22 (approx)",
       "status": "active",
       "url": "https://www.ebay.com/itm/840224267298"
+    },
+    {
+      "found": "2026-12-17",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS 350 tribute, 4-speed, red",
+      "price": 55495,
+      "price_type": "asking",
+      "source": "Hemmings (email alert)",
+      "location": "Lithia Springs, GA",
+      "grade": "Older restoration",
+      "score": "MATCH",
+      "notes": "Streetside Classics Atlanta. Professional red respray with stripes, build receipts from about 2008, 350 crate engine, Muncie 4-speed, 12-bolt, power steering and front discs, 11,560 miles since build. Also on eBay (287802421403) and ClassicCars.com (CC-2145063) at the same price. Sits above the $44k to $50k driver asks but under the ceiling.",
+      "red_flags": "SS tribute, not a real SS. Streetside eBay copy shows an all-zero VIN; ClassicCars.com shows VIN 124379N707476. Dealer warranty only 1 month / 250 miles.",
+      "ends": "",
+      "status": "active",
+      "url": "https://www.hemmings.com/classifieds/listing/1969-chevrolet-camaro-lithia-springs-ga-2983522"
+    },
+    {
+      "found": "2026-12-17",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS convertible, Z11 pace car claim, white/red",
+      "price": 63780,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Palm Desert, CA",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Buy It Now $63,780 or best offer, seller desertprivatecollection (100% positive, since 2008). Convertible VIN 124679N642172, 350 automatic, 40,540 miles. Real Z11 Indy Pace Car convertibles usually bring well over $65k, so an offer could land a white/red SS-look convertible under the ceiling.",
+      "red_flags": "Condition not verified: seller description did not load. Z11 pace car status not documented on the page; treat as a tribute until the trim tag and paperwork check out. Title unspecified.",
+      "ends": "2027-01-15 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/287801963654"
+    },
+    {
+      "found": "2026-12-17",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang convertible, 302 automatic, Lime Gold",
+      "price": 29000,
+      "price_type": "current bid",
+      "source": "eBay Motors (email alert)",
+      "location": "Lawrence, KS",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Auction opening at $29,000 with no bids, no reserve stated, ends about Dec 23. Private seller klash01 (100%, 6,500+ ratings). 42,806 miles, clean title, A/C and power steering; seller says 'incredible condition, runs perfect'. In line with the $31.75k 1969 convertible sale in comps.",
+      "red_flags": "Condition not verified: seller description did not load. $2,000 deposit. Confirm the 9T03F130167 VIN is a factory convertible (03 body code checks out).",
+      "ends": "2026-12-23 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/407437987304"
     }
   ]
 }

@@ -81,3 +81,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Beverly Hills Car Club lists a 1969 Camaro coupe at $26,500 on eBay and Hemmings, half of driver asks. Treat as an as-is car until photos show otherwise.
 - Classic Car Deals (Cadillac MI) keeps adding 1969 Mustangs and Camaros with placeholder VINs and no condition write-up (Mustang $44.9k, Mustangs $14.9k to $15k, Camaro drag car $44.9k, Dart Swinger 340 $39.9k). Still skipped.
 - Red Line Muscle Cars (Wilson OK) relisted its 327 3-speed 1969 Camaro coupe at $45,000 on eBay; no description.
+
+## 2026-12-17 asks (eBay alerts, Hemmings alert, ClassicCars.com)
+- Duffy's Classic Cars (Cedar Rapids IA) runs a 9,022-mile LeMans Blue 1969 Camaro SS 350 auto on eBay from $5,000 with a reserve, but asks $74,950 on ClassicCars.com (CC-2121473). Over the ceiling; skipped.
+- Streetside Classics' 1969 Camaro SS tribute 502 6-speed (asks $85,495) is at $25,100 on eBay with the reserve not met. Their 1969 Corvette L36 427/390 also opened at $1,000; 427 Corvettes clear the $40k ceiling.
+- A Touch of Classics (Midlothian TX) asks $65,000 for a 1969 Camaro convertible 350 4-speed with A/C, no VIN or condition write-up. At the ceiling; skipped until described.
+- 1969 Mustang GT convertible 351 4-speed at $17,950 (merit_cars, NY) is a project ("good car to restore"); skipped.
+- American Steel Classics added a 1969 Charger 440 auto at $42,500 on eBay; per earlier notes, their sub-$50k Chargers are projects. Skipped.
+- BaT Dec 16 1960s listings: 1969 Corvette convertible L71 427/435 4-speed (expected well over $40k), skipped.
