@@ -89,3 +89,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - 1969 Mustang GT convertible 351 4-speed at $17,950 (merit_cars, NY) is a project ("good car to restore"); skipped.
 - American Steel Classics added a 1969 Charger 440 auto at $42,500 on eBay; per earlier notes, their sub-$50k Chargers are projects. Skipped.
 - BaT Dec 16 1960s listings: 1969 Corvette convertible L71 427/435 4-speed (expected well over $40k), skipped.
+
+## 2026-12-18 results and asks (eBay alerts, Hemmings alert, BaT email, ClassicCars.com)
+- eBay results: the Cleves 1969 Camaro convertible (383/700R4) bid to $48,050 with 16 bids on Dec 17, reserve not met; relisted again. The Gateway 428 CJ Mach 1 eBay auction ended Dec 16 with no bids at $38,400; it is now a $64,000 eBay classified and still $64,000 on ClassicCars.
+- Gateway Classic Cars eBay auctions with reserves open well under their real asks: supercharged LS3 1969 Camaro RS (Las Vegas) at $62,400, true RS/SS L48 4-speed (Las Vegas) at $61,800, LT1/8-speed restomod (Lake Mary FL) at $40,200. All skipped; these finish well over $65k.
+- Duffy's Classic Cars relisted a 5.3L/4-speed red 1969 Camaro coupe at $5,000 with a reserve. Skipped per earlier Duffy's pattern.
+- 1970 Challengers on eBay: American Steel Classics T/A (JH23J0B, 340 Six Pack) at $39,500 (their sub-$50k cars are projects), Hemi R/T at $1 with reserve, Streetside 383 4-speed convertible at $5,000 with reserve. All skipped.
+- BaT Dec 17 1960s listings: 1969 Camaro Z/28 4-speed and 1969 Shelby GT500, both expected well over the $65k ceiling. Skipped.
+- Street Dreams Texas cross-listed its red 1969 Mustang convertible (already tracked as CC-2057755) on eBay at the same $49,500.
+- ClassicCars.com: Silver Auctions Arizona (Jan 29-30, 2027) has a restored 307 3-speed 1969 Camaro coupe; no new Charger, GTO, Dart or Challenger drivers under the ceilings.
