@@ -98,3 +98,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - BaT Dec 17 1960s listings: 1969 Camaro Z/28 4-speed and 1969 Shelby GT500, both expected well over the $65k ceiling. Skipped.
 - Street Dreams Texas cross-listed its red 1969 Mustang convertible (already tracked as CC-2057755) on eBay at the same $49,500.
 - ClassicCars.com: Silver Auctions Arizona (Jan 29-30, 2027) has a restored 307 3-speed 1969 Camaro coupe; no new Charger, GTO, Dart or Challenger drivers under the ceilings.
+
+## 2026-12-19 results and asks (BaT email, eBay alerts, ClassicCars.com, Hemmings alert)
+- 1969 Mustang Mach 1 M-Code 351 4-speed: bid to EUR 36,500 (about $38k), no sale (BaT, Dec 17, 2026). 351 Mach 1s are not clearing $40k at auction.
+- BaT Dec 17 to 18, related: LS3 '69-style Camaro coupe bid to $68.5k; 350 1967 Camaro coupe 5-speed sold $55k; 1967 Camaro RS/SS Indy Pace Car convertible sold $61k; big-block 1970 Corvette coupe 4-speed sold $27.5k; 1968 Corvette convertible 427 4-speed bid to $32.25k; Ram Jet 502 1968 Camaro convertible bid to $47k.
+- American Steel Classics (Celeste TX) relisted four 1969 Chargers on eBay at $38.5k to $48.5k (new item ids 860245xxxxxx). Same project cars as before; skipped.
+- Classic Auto Mall's unrestored 1969 Corvettes ($32.5k convertible, $39.9k coupe) relisted on eBay with new item ids; skipped as before.
+- Real X77 1969 Camaro Z/28 (DZ 302, M21) on eBay from Past and Present Motor Cars, Ocoee FL: $17,994 opening, reserve, VIN all zeros. Real Z/28s bring well over $65k; skipped.
+- eBay 1969 Camaro asks this week: $45k (327 3-speed, Red Line, OK), $48.9k (SS, Black Tie, NJ), $62.9k (396 4-speed, Supersport Classics, FL). ClassicCars: $65k convertible 350 4-speed (Midlothian TX).
+- Verdi Aspen S6 lithium with CarPlay: $11,299 new (Rincon GA) (golf-cart-6).
