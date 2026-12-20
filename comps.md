@@ -107,3 +107,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Real X77 1969 Camaro Z/28 (DZ 302, M21) on eBay from Past and Present Motor Cars, Ocoee FL: $17,994 opening, reserve, VIN all zeros. Real Z/28s bring well over $65k; skipped.
 - eBay 1969 Camaro asks this week: $45k (327 3-speed, Red Line, OK), $48.9k (SS, Black Tie, NJ), $62.9k (396 4-speed, Supersport Classics, FL). ClassicCars: $65k convertible 350 4-speed (Midlothian TX).
 - Verdi Aspen S6 lithium with CarPlay: $11,299 new (Rincon GA) (golf-cart-6).
+
+## 2026-12-20 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT Dec 19: Anniversary-Edition 427-powered 1969 Camaro coupe 4-speed sold $83,000 (built car, not comparable to a driver). 1969 Mercury Cyclone CJ 428 4-speed bid to $46,500. 1965 Chevelle Malibu SS sold $40,000.
+- New BaT listing skipped: supercharged LT4 1969 Camaro coupe (supercharged restomods finish well over $71.5k).
+- eBay: real L71 427/435 1969 Corvette coupe (Kingsville TX, private seller, 1 item sold) at $5,100 with 17 bids, reserve not met. L71s finish far over the $40k ceiling; skipped.
+- Streetside Classics' 502 6-speed 1969 Camaro SS tribute (asks $85,495) is back on eBay from $1,000 with a reserve. Skipped as before.
+- GR Auto Gallery relisted its 1969 Corvettes ($27.9k convertible, $29.9k coupe) under new eBay ids; tracked entries updated.
+- eBay 1969 Camaro asks this week: $57.9k (350 manual, Auburn MA), $63.9k (SS 350 auto, Grand Rapids MI).

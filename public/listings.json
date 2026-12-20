@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:50:56Z",
+  "updated": "2026-12-20T15:10:00Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -710,10 +710,10 @@
       "grade": "Unclear",
       "score": "MATCH",
       "notes": "GR Auto Gallery, Buy It Now $27,900 or Best Offer. Convertible, 401ci V8 (not original), 4-speed manual, blue interior, 50k miles. Low end of the $27.9k to $37k sub-ceiling asks. Also on ClassicCars.com (CC-2144723) at $28,140: seller calls it a great-running, well-kept driver with a GM 400 crate engine (~10k miles), newer brakes and radiator, VIN 194679S713604 (real 1969 convertible).",
-      "red_flags": "Condition not verified: seller description did not load; read it before buying. VIN is all zeros, title status unspecified. Recent buyer feedback on this dealer alleges a VIN/title mismatch and an undisclosed mechanical defect. $500 deposit. Update 2026-12-16: the same car is on ClassicCars.com (#2144723, $28,140 plus fees) with VIN 194679S713604, a 400 crate engine with about 10k miles, and the dealer calling it a well-kept driver, sold as-is.",
-      "ends": "2026-12-20 (approx)",
+      "red_flags": "Condition not verified: seller description did not load; read it before buying. VIN is all zeros, title status unspecified. Recent buyer feedback on this dealer alleges a VIN/title mismatch and an undisclosed mechanical defect. $500 deposit. Update 2026-12-16: the same car is on ClassicCars.com (#2144723, $28,140 plus fees) with VIN 194679S713604, a 400 crate engine with about 10k miles, and the dealer calling it a well-kept driver, sold as-is. Update 2026-12-20: relisted on eBay as item 147736959361 (was 147730274064), same $27,900 ask, VIN still all zeros.",
+      "ends": "2026-12-25 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/147730274064"
+      "url": "https://www.ebay.com/itm/147736959361"
     },
     {
       "found": "2026-12-15",
@@ -727,10 +727,10 @@
       "grade": "Unclear",
       "score": "MATCH",
       "notes": "GR Auto Gallery, Buy It Now $29,900 or Best Offer. 350 V8, black exterior and interior, 22,210 miles shown. May be the same car as ClassicCars.com CC-2128778 ($30,110, Plainfield IN), already on the list.",
-      "red_flags": "Condition not verified: seller description did not load. VIN is all zeros, title status unspecified. Same dealer feedback concerns as the LeMans Blue convertible. $500 deposit.",
-      "ends": "2026-12-20 (approx)",
+      "red_flags": "Condition not verified: seller description did not load. VIN is all zeros, title status unspecified. Same dealer feedback concerns as the LeMans Blue convertible. $500 deposit. Update 2026-12-20: relisted on eBay as item 147736934387 (was 147730214145), same $29,900 ask.",
+      "ends": "2026-12-25 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/147730214145"
+      "url": "https://www.ebay.com/itm/147736934387"
     },
     {
       "found": "2026-12-15",
@@ -1088,6 +1088,74 @@
       "ends": "",
       "status": "active",
       "url": "https://www.powersports.com/Vehicle/2026-Verdi-Aspen+6+Passenger+-277c551b-8156-4d27-9d18-beb499256446"
+    },
+    {
+      "found": "2026-12-20",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "383-Powered 1969 Chevrolet Camaro Coupe 5-Speed",
+      "price": 0,
+      "price_type": "current bid",
+      "source": "Bring a Trailer (email alert)",
+      "location": "",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Opened on BaT Dec 19. 383 stroker with a 5-speed manual, coupe. Expected finish about $45k to $60k: a frame-off 383 coupe bid to $43k (AutoHunter, Mar 2026) and a 350 5-speed 1967 coupe sold $55k (BaT, Dec 2026). Under the $65k ceiling.",
+      "red_flags": "Condition not verified: listing page blocked; read it before bidding. Modified drivetrain (383 stroker, 5-speed), not original.",
+      "ends": "2026-12-26 (approx)",
+      "status": "active",
+      "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-657/"
+    },
+    {
+      "found": "2026-12-20",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS coupe, 350 automatic, Dover White",
+      "price": 63900,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Grand Rapids, MI",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Garage Kept Motors (100% feedback, 584 sold), $63,900 or Best Offer. 350 V8, automatic, Dover White with blue interior, 90,668 miles, real VIN 124379N656292. Just under the $65k ceiling, top of the driver ask band.",
+      "red_flags": "Condition not verified: seller description did not load. SS claim unverified (VIN does not prove SS). Title status unspecified. $500 deposit.",
+      "ends": "2026-12-26 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/880220325621"
+    },
+    {
+      "found": "2026-12-20",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro coupe, 350 manual, maroon",
+      "price": 57900,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Auburn, MA",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "High Octane Classics (100% feedback), $57,900 or Best Offer. 350 V8, manual, maroon with black interior, 54,860 miles, real VIN 124379N702801. Inside the $44k to $65k driver ask band.",
+      "red_flags": "Condition not verified: seller description did not load. Title status unspecified. $250 deposit.",
+      "ends": "2026-12-26 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/147736611719"
+    },
+    {
+      "found": "2026-12-20",
+      "search": "camaro-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Camaro SS convertible, V8 4-speed, gray",
+      "price": 19100,
+      "price_type": "current bid",
+      "source": "eBay Motors (email alert)",
+      "location": "Ocoee, FL",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Auction by Past and Present Motor Cars (100% feedback), $19,100 with 6 bids, reserve not met. Convertible, 4-speed, 304 miles shown (likely since restoration), clear title. Expected finish about $55k to $70k: a restored 383 convertible sold $62.1k (Hagerty, Jul 2026).",
+      "red_flags": "Condition not verified: seller description did not load. VIN all zeros; SS claim unverified. This seller opens cars far under value with a reserve, so the reserve may sit near or above the ceiling.",
+      "ends": "2026-12-26 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/920274780595"
     }
   ]
 }
