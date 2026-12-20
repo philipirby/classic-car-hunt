@@ -12,7 +12,7 @@
       ],
       "make": "Ford",
       "model": "Mustang",
-      "ceiling": 65000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08"
     },
@@ -36,7 +36,7 @@
       ],
       "make": "Dodge",
       "model": "Charger",
-      "ceiling": 65000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08"
     },
@@ -85,7 +85,7 @@
       ],
       "make": "Chevrolet",
       "model": "Camaro",
-      "ceiling": 65000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08"
     },
