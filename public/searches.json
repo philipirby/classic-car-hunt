@@ -24,7 +24,7 @@
       ],
       "make": "Chevrolet",
       "model": "Corvette Stingray",
-      "ceiling": 40000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08"
     },
@@ -48,7 +48,7 @@
       ],
       "make": "Dodge",
       "model": "Challenger",
-      "ceiling": 40000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08",
       "notes": "No 1969 Challenger exists; 1970 was the first year."
@@ -61,7 +61,7 @@
       ],
       "make": "Pontiac",
       "model": "GTO",
-      "ceiling": 40000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08"
     },
@@ -73,7 +73,7 @@
       ],
       "make": "Dodge",
       "model": "Dart",
-      "ceiling": 40000,
+      "ceiling": 75000,
       "active": true,
       "added": "2026-12-08"
     },
