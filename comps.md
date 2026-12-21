@@ -115,3 +115,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Streetside Classics' 502 6-speed 1969 Camaro SS tribute (asks $85,495) is back on eBay from $1,000 with a reserve. Skipped as before.
 - GR Auto Gallery relisted its 1969 Corvettes ($27.9k convertible, $29.9k coupe) under new eBay ids; tracked entries updated.
 - eBay 1969 Camaro asks this week: $57.9k (350 manual, Auburn MA), $63.9k (SS 350 auto, Grand Rapids MI).
+
+## 2026-12-21 results and asks (BaT email, eBay alerts, ClassicCars.com backfill after the $75k ceiling raise)
+- BaT Dec 20: 415-powered 1969 Camaro coupe bid to $56,000, no sale. Related: fuel-injected 1968 Camaro coupe bid to $30,250; 1968 Camaro coupe 4-speed bid to $31,250; 1963 Corvette convertible 4-speed sold $44,750; LS3 1967 Chevelle bid to $63k.
+- New BaT listing skipped: 555-powered 1969 Camaro coupe 6-speed (big-block restomods finish near or over $75k).
+- ClassicCars.com asks, $40k to $75k band now in range: 1969 Corvette 22 listings ($41k to $72.5k; restored 427 convertibles $65k to $69k). 1969 GTO 16 listings ($44,995 to $74,500; matching-number drivers $48k to $64k). 1970 Challenger 11 listings ($45,495 to $75k; 340 and 383 R/T drivers $55k to $60k). 1969 Dart 7 listings ($40,110 to $59,900; GTS and 340 Swinger cars $41k to $48k). 1969 Charger 4 listings ($42.5k to $74,110).
+- The GTO median ($75.5k, 4 sales) and Challenger median ($90k) sit above most restored-driver asks, so several asks score STANDOUT on paper. Refresh both with more sales before relying on it.
+- Skipped: Classic Car Deals (Cadillac MI) Corvettes at $44.9k to $54.9k (pattern: placeholder VINs, no write-up); GR Auto Gallery 1969 Charger at $74,110 (Kentwood MI/Plainfield IN, all-zero VIN pattern); Skyway Classics 383 Challenger at $54,997 and 350 T-top Corvette at $44,997 (no restoration history).
+- eBay saved-search alerts still cap at the old ceilings ($65k and $40k); raise them to $75k on eBay so new listings in the gap get emailed.
