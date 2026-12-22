@@ -123,3 +123,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - The GTO median ($75.5k, 4 sales) and Challenger median ($90k) sit above most restored-driver asks, so several asks score STANDOUT on paper. Refresh both with more sales before relying on it.
 - Skipped: Classic Car Deals (Cadillac MI) Corvettes at $44.9k to $54.9k (pattern: placeholder VINs, no write-up); GR Auto Gallery 1969 Charger at $74,110 (Kentwood MI/Plainfield IN, all-zero VIN pattern); Skyway Classics 383 Challenger at $54,997 and 350 T-top Corvette at $44,997 (no restoration history).
 - eBay saved-search alerts still cap at the old ceilings ($65k and $40k); raise them to $75k on eBay so new listings in the gap get emailed.
+
+## 2026-12-22 results and asks (BaT email, eBay alerts, Hemmings alert, ClassicCars.com)
+- BaT Dec 21: 1969 Camaro SS 396 convertible pace car bid to $118,000, no sale. Related: 400-powered 1969 Firebird convertible sold $32,250; 347-powered 1966 Mustang fastback 5-speed sold $60,000; 347 1966 Mustang coupe sold $37,750; GT350-style 1967 Mustang convertible 5-speed sold $86,000.
+- No 1969 or 1970 target cars among the new BaT 1960s listings on Dec 21.
+- eBay results: the Cleves black Z/28-trim 1969 Camaro coupe (350 automatic) bid to $35,700 with 38 bids, reserve not met, relisted. Beverly Hills Car Club's Fathom Green 1969 Camaro coupe sold at its $26,500 ask on Dec 16. The Elyria COPO tribute is at $64,359 with 21 bids, reserve not met.
+- 1969 Corvette L46 4-speed driver coupe with small flaws asks $25,000 (private seller, Sea Girt NJ), under the $30k to $40k band for driver coupes.
+- Skipped: 1970 Challenger R/T 383 4-speed survivor, green, 44,412 miles, on eBay from $20,994 with a reserve (Past and Present Motor Cars, Ocoee FL). A car with the same color and mileage was listed at $114,970 (WeBe Autos, Calverton NY) in October, so it will not finish under $75k.
+- Skipped: LS-swapped 1969 Camaro at $45,000 (Classic Auto Mall, Morgantown PA; also the Dec 22 Hemmings alert): satin black and primer, no carpet or headliner, unfinished project. S-code Mach 1 project (Manahawkin NJ, $11,000 Buy It Now). G-code Boss 302 (Mesa AZ, $125,293 Buy It Now, $3,500 opening bid with reserve).
+- Golf carts: no new lifted six-seater met all four requirements. Asks steady: ActivEV Pulse 6 lifted $13,495 (CA) and $13,995 (VA), Denago Rover XL6 $13,495 (Sandy UT), Dach Apollo 4+2 $14,580.
