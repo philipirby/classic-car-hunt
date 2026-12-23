@@ -132,3 +132,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Skipped: 1970 Challenger R/T 383 4-speed survivor, green, 44,412 miles, on eBay from $20,994 with a reserve (Past and Present Motor Cars, Ocoee FL). A car with the same color and mileage was listed at $114,970 (WeBe Autos, Calverton NY) in October, so it will not finish under $75k.
 - Skipped: LS-swapped 1969 Camaro at $45,000 (Classic Auto Mall, Morgantown PA; also the Dec 22 Hemmings alert): satin black and primer, no carpet or headliner, unfinished project. S-code Mach 1 project (Manahawkin NJ, $11,000 Buy It Now). G-code Boss 302 (Mesa AZ, $125,293 Buy It Now, $3,500 opening bid with reserve).
 - Golf carts: no new lifted six-seater met all four requirements. Asks steady: ActivEV Pulse 6 lifted $13,495 (CA) and $13,995 (VA), Denago Rover XL6 $13,495 (Sandy UT), Dach Apollo 4+2 $14,580.
+
+## 2026-12-23 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT Dec 22: 582-powered 1969 Camaro coupe 5-speed sold $93,000 (built car, not comparable to a driver). 1969 Corvette coupe L36 427/390 4-speed bid to $36,750, no sale. Related: 1968 Camaro convertible 327 3-speed, no reserve, sold $45,000; 1967 Mustang coupe 289 sold $20,000; 1972 Camaro SS 396 4-speed sold $43,500.
+- No 1969 or 1970 target cars among the new BaT 1960s listings on Dec 22.
+- Streetside Classics Nashville asks: 302 Mach 1 tribute fastback $60,495, RS Z/28 tribute 350 automatic $73,495, GTO Judge tribute $67,495.
+- Skipped on eBay for real asks well over $75k: 454 RS convertible in Mesa AZ (opens $3,500, Buy It Now $87,293), 302 4-speed in Cheswick PA (opens $500, Buy It Now $99,995), Streetside 502 tribute, two Gateway RS cars, the Gateway LT1 restomod and the Streetside supercharged Hemi Charger, all repeats.
+- Skipped: Classic Auto Mall's satin black LS Camaro ($45,000, now also on eBay), still the unfinished project noted Dec 22. 1969 Corvette in Vineland NJ (Hemmings; $19,901 on Geebo) is a project with frame rust.
+- Barrett-Jackson Scottsdale consignments now on ClassicCars.com with no price, reserve or condition write-up: 302 automatic Mustang fastback in Candy Apple Red (CC-2146187), L46 4-speed Corvette convertible in Daytona Yellow, 67,993 miles (CC-2146279), 340 Challenger R/T convertible re-creation (CC-2146301). Skipped as Unclear; check again when the docket posts details.
+- Golf carts: no new lifted six-seater met all four requirements. Dach Apollo 4+2 still $14,580; ActivEV Pulse 6 lifted $13,995 (VA).
