@@ -141,3 +141,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Skipped: Classic Auto Mall's satin black LS Camaro ($45,000, now also on eBay), still the unfinished project noted Dec 22. 1969 Corvette in Vineland NJ (Hemmings; $19,901 on Geebo) is a project with frame rust.
 - Barrett-Jackson Scottsdale consignments now on ClassicCars.com with no price, reserve or condition write-up: 302 automatic Mustang fastback in Candy Apple Red (CC-2146187), L46 4-speed Corvette convertible in Daytona Yellow, 67,993 miles (CC-2146279), 340 Challenger R/T convertible re-creation (CC-2146301). Skipped as Unclear; check again when the docket posts details.
 - Golf carts: no new lifted six-seater met all four requirements. Dach Apollo 4+2 still $14,580; ActivEV Pulse 6 lifted $13,995 (VA).
+
+## 2026-12-24 results and asks (BaT email, eBay alerts, Hemmings alert, ClassicCars.com)
+- BaT Dec 23: 1969 Corvette convertible L71 427/435 4-speed sold $86,000. Related: 383-powered 1967 Camaro convertible sold $42,500; 1967 GTO sold $43,500; 1965 Mustang convertible 289 sold $19,500.
+- New BaT listing skipped: 1969 Shelby GT500 fastback, no reserve (expected well over $75k).
+- Streetside Classics' blue 383 4-speed 1970 Challenger convertible (Lutz FL) has a real ask of $69,495 on ClassicCars.com (CC-2027734); the VIN decodes to an original 318 car. The eBay auctions from $5,000 are the same car.
+- eBay results: the Elyria COPO tribute was ended by its seller unsold ($98,000 Buy It Now). The Lawrence KS Lime Gold Mustang convertible drew no bids at $29,000.
+- Skipped: 1969 Camaro 350, blue, $37,900 (X2 Builders, Granite City IL), salvage title and no condition write-up. 1969 Corvette convertible bare-body project at $3,000 (Virginia Beach VA). Gateway 1969 Mach 1 351 automatic at $66,000 (O'Fallon IL), no condition or title details. NCRS Top Flight L46 convertible with no price (Clifton Park NY), a show car.
+- Repeats skipped on eBay: Classic Auto Mall's two unrestored Corvettes, the Streetside L36 427 Corvette, the American Steel Classics $42,500 Charger, the Ocoee X77 Z/28 (now $25,100, reserve not met).
+- Golf carts: no new lifted six-seater met all four requirements. ActivEV Pulse 6 lifted $13,995 (VA), Dach Apollo 4+2 $14,580, both with only front independent suspension listed.
