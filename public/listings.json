@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:49:02Z",
+  "updated": "2026-12-25T14:49:43Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -709,11 +709,11 @@
       "location": "Plainfield, IN",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "GR Auto Gallery, Buy It Now $27,900 or Best Offer. Convertible, 401ci V8 (not original), 4-speed manual, blue interior, 50k miles. Low end of the $27.9k to $37k sub-ceiling asks. Also on ClassicCars.com (CC-2144723) at $28,140: seller calls it a great-running, well-kept driver with a GM 400 crate engine (~10k miles), newer brakes and radiator, VIN 194679S713604 (real 1969 convertible).",
+      "notes": "GR Auto Gallery, Buy It Now $27,900 or Best Offer. Convertible, 401ci V8 (not original), 4-speed manual, blue interior, 50k miles. Low end of the $27.9k to $37k sub-ceiling asks. Also on ClassicCars.com (CC-2144723) at $28,140: seller calls it a great-running, well-kept driver with a GM 400 crate engine (~10k miles), newer brakes and radiator, VIN 194679S713604 (real 1969 convertible). Relisted Dec 25 as eBay item 147743462501 at the same $27,900 (matched by dealer price pattern; item page not reopened).",
       "red_flags": "Condition not verified: seller description did not load; read it before buying. VIN is all zeros, title status unspecified. Recent buyer feedback on this dealer alleges a VIN/title mismatch and an undisclosed mechanical defect. $500 deposit. Update 2026-12-16: the same car is on ClassicCars.com (#2144723, $28,140 plus fees) with VIN 194679S713604, a 400 crate engine with about 10k miles, and the dealer calling it a well-kept driver, sold as-is. Update 2026-12-20: relisted on eBay as item 147736959361 (was 147730274064), same $27,900 ask, VIN still all zeros.",
-      "ends": "2026-12-25 (approx)",
+      "ends": "2026-12-30 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/147736959361"
+      "url": "https://www.ebay.com/itm/147743462501"
     },
     {
       "found": "2026-12-15",
@@ -726,11 +726,11 @@
       "location": "Plainfield, IN",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "GR Auto Gallery, Buy It Now $29,900 or Best Offer. 350 V8, black exterior and interior, 22,210 miles shown. May be the same car as ClassicCars.com CC-2128778 ($30,110, Plainfield IN), already on the list.",
+      "notes": "GR Auto Gallery, Buy It Now $29,900 or Best Offer. 350 V8, black exterior and interior, 22,210 miles shown. May be the same car as ClassicCars.com CC-2128778 ($30,110, Plainfield IN), already on the list. Relisted Dec 25 as eBay item 147743424626 at the same $29,900 (matched by dealer price pattern; item page not reopened).",
       "red_flags": "Condition not verified: seller description did not load. VIN is all zeros, title status unspecified. Same dealer feedback concerns as the LeMans Blue convertible. $500 deposit. Update 2026-12-20: relisted on eBay as item 147736934387 (was 147730214145), same $29,900 ask.",
-      "ends": "2026-12-25 (approx)",
+      "ends": "2026-12-30 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/147736934387"
+      "url": "https://www.ebay.com/itm/147743424626"
     },
     {
       "found": "2026-12-15",
@@ -771,13 +771,13 @@
       "search": "charger-69",
       "year": 1969,
       "title": "1969 Dodge Charger 383 manual, numbers matching, Galen Govier documented",
-      "price": 44321,
+      "price": 51100,
       "price_type": "current bid",
       "source": "eBay Motors (email alert)",
       "location": "Pompano Beach, FL",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "KDs Auto auction, $1.25 with 2 bids, reserve not met, ends about Dec 25. Real Charger VIN (XP29H9B367922, 383), numbers matching with a Govier report and a 'White Hat Special' package, 68.6k miles, clean title. Restored non-Daytona Chargers have sold for $75k and up, so the reserve is likely near or over the $65k ceiling. At $44,321 with 22 bids on Dec 23.",
+      "notes": "KDs Auto auction, $1.25 with 2 bids, reserve not met, ends about Dec 25. Real Charger VIN (XP29H9B367922, 383), numbers matching with a Govier report and a 'White Hat Special' package, 68.6k miles, clean title. Restored non-Daytona Chargers have sold for $75k and up, so the reserve is likely near or over the $65k ceiling. At $44,321 with 22 bids on Dec 23. At $51,100 with 33 bids on Dec 25, reserve not met, about 9 hours left.",
       "red_flags": "Condition not verified: seller description did not load. Reserve not met and unknown. $1,500 deposit. Seller rated 4.2 of 5 for accurate descriptions.",
       "ends": "2026-12-25 (approx)",
       "status": "active",
@@ -930,11 +930,11 @@
       "location": "Bradenton, FL",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Skyway Classics, Buy It Now $53,997 or Best Offer. 350 V8 (listed as L98, so a later engine), 4-speed manual, 36,898 miles. Inside the $44k to $65k driver ask band.",
+      "notes": "Skyway Classics, Buy It Now $53,997 or Best Offer. 350 V8 (listed as L98, so a later engine), 4-speed manual, 36,898 miles. Inside the $44k to $65k driver ask band. Relisted by Dec 25 as eBay item 267881443654 at the same $53,997 (matched by price; item page not reopened).",
       "red_flags": "Condition not verified: seller description did not load. VIN given as 129379N634612, which does not decode as a factory Camaro (should start 123 or 124); check the cowl tag and title. Title unspecified. Seller at 92.9% feedback.",
       "ends": "",
       "status": "active",
-      "url": "https://www.ebay.com/itm/267875161158"
+      "url": "https://www.ebay.com/itm/267881443654"
     },
     {
       "found": "2026-12-18",
@@ -998,11 +998,11 @@
       "location": "Wilson, OK",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Red Line Muscle Cars (100% feedback, 293 sold), $45,000 or Best Offer. 327/210, 3-speed manual, clean title, real VIN 124379N506761. Base coupe at the low end of the $44k to $50k driver band. Relisted Dec 21 under a new eBay id at the same $45,000.",
+      "notes": "Red Line Muscle Cars (100% feedback, 293 sold), $45,000 or Best Offer. 327/210, 3-speed manual, clean title, real VIN 124379N506761. Base coupe at the low end of the $44k to $50k driver band. Relisted Dec 21 under a new eBay id at the same $45,000. Relisted again by Dec 25 as eBay item 206790166525, same VIN and $45,000.",
       "red_flags": "Condition not verified: seller description did not load. Mileage shown as 12,345 (placeholder). Listing ends in about 2 days, so it may be a relist.",
-      "ends": "",
+      "ends": "2026-12-28 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/206784384342"
+      "url": "https://www.ebay.com/itm/206790166525"
     },
     {
       "found": "2026-12-19",
@@ -1043,17 +1043,17 @@
       "search": "camaro-69",
       "year": 1969,
       "title": "1969 Chevrolet Camaro coupe, Z/28 trim, 350 automatic, black",
-      "price": 35700,
+      "price": 8800,
       "price_type": "current bid",
       "source": "eBay Motors (email alert)",
       "location": "Cleves, OH",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Auction by dpfaff400 (100% feedback), reserve not met at $8,800 with 1 bid. 350, automatic, PS, power disc brakes, buckets and console, 88k miles, clean title, VIN 124379N554207. Seller calls it solid and straight. Expected finish for a base 350 coupe driver: about $35k to $45k, under the ceiling. At $29,369 with 17 bids on Dec 21. The first auction ended Dec 21 at $35,700 with 38 bids, reserve not met. Relisted at $8,800 with 1 bid, so the reserve sits above $35,700. VIN 124379N554207. At $9,800 with 2 bids on Dec 23. At $35,700 with 13 bids on Dec 24, reserve not met, closing that day.",
+      "notes": "Auction by dpfaff400 (100% feedback), reserve not met at $8,800 with 1 bid. 350, automatic, PS, power disc brakes, buckets and console, 88k miles, clean title, VIN 124379N554207. Seller calls it solid and straight. Expected finish for a base 350 coupe driver: about $35k to $45k, under the ceiling. At $29,369 with 17 bids on Dec 21. The first auction ended Dec 21 at $35,700 with 38 bids, reserve not met. Relisted at $8,800 with 1 bid, so the reserve sits above $35,700. VIN 124379N554207. At $9,800 with 2 bids on Dec 23. At $35,700 with 13 bids on Dec 24, reserve not met, closing that day. Dec 24 auction ended without a sale and the car was relisted at $8,800, no bids, reserve not met (same VIN). Third auction; the reserve is above $35,700.",
       "red_flags": "Condition not verified: seller description did not load. Z/28 trim only, not a real Z/28. Same seller relisted a 1969 Camaro convertible three times this month; check whether the reserve is realistic.",
-      "ends": "2026-12-24 (approx)",
+      "ends": "2026-12-27 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/198883910662"
+      "url": "https://www.ebay.com/itm/198890016342"
     },
     {
       "found": "2026-12-19",
@@ -1683,6 +1683,40 @@
       "ends": "2027-01-02 (approx)",
       "status": "active",
       "url": "https://www.ebay.com/itm/900192055313"
+    },
+    {
+      "found": "2026-12-25",
+      "search": "mustang-69",
+      "year": 1969,
+      "title": "1969 Ford Mustang GT convertible, S-code 390, automatic, red",
+      "price": 58000,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Dearborn, MI",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Gateway Classic Cars, $58,000 classified, same ask on ClassicCars.com (CC-2114354). Factory S-code 390 GT convertible, VIN 9F03S115980, C6 automatic, 3.25 Traction-Lok, power front discs, power steering, power top. One owner since 1980, Marti Report available, 81,891 miles.",
+      "red_flags": "Condition not verified: the dealer calls it highly original and says nothing about restoration, rust or flaws. eBay shows an all-zero VIN and unspecified title. Ask for underbody photos and the Marti Report.",
+      "ends": "",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/168947218994"
+    },
+    {
+      "found": "2026-12-25",
+      "search": "challenger-70",
+      "year": 1970,
+      "title": "1970 Dodge Challenger coupe, 5.7 Hemi swap, automatic, green",
+      "price": 49500,
+      "price_type": "asking",
+      "source": "eBay Motors (email alert)",
+      "location": "Santa Fe, NM",
+      "grade": "Unclear",
+      "score": "MATCH",
+      "notes": "Private seller (100% feedback, 56 sold), Buy It Now $49,500 or Best Offer. Modern 5.7 Hemi, automatic, clean title, 46,200 miles, VIN JH23C0E120128. Below the $54k to $60k asks for 340 and 383 drivers. Listed about Dec 13; missed earlier because the eBay alert caps at $40k.",
+      "red_flags": "Condition not verified: seller description did not load; read it before buying. The VIN's C engine code is a six-cylinder car, so the Hemi is a swap: check who did the work. $1,000 deposit.",
+      "ends": "2027-01-12 (approx)",
+      "status": "active",
+      "url": "https://www.ebay.com/itm/307333977219"
     }
   ]
 }

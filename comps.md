@@ -150,3 +150,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Skipped: 1969 Camaro 350, blue, $37,900 (X2 Builders, Granite City IL), salvage title and no condition write-up. 1969 Corvette convertible bare-body project at $3,000 (Virginia Beach VA). Gateway 1969 Mach 1 351 automatic at $66,000 (O'Fallon IL), no condition or title details. NCRS Top Flight L46 convertible with no price (Clifton Park NY), a show car.
 - Repeats skipped on eBay: Classic Auto Mall's two unrestored Corvettes, the Streetside L36 427 Corvette, the American Steel Classics $42,500 Charger, the Ocoee X77 Z/28 (now $25,100, reserve not met).
 - Golf carts: no new lifted six-seater met all four requirements. ActivEV Pulse 6 lifted $13,995 (VA), Dach Apollo 4+2 $14,580, both with only front independent suspension listed.
+
+## 2026-12-25 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT Dec 24: 1969 Camaro Z/28 4-speed sold $77,500, just over the $75k ceiling. 1969 Shelby GT500, no reserve, sold $115,000. Related: 1967 Camaro RS convertible, fuel-injected, bid to $42,000; 302-powered 1966 Mustang coupe sold $26,250; GT500KR-style 428 1968 Mustang convertible sold $94,000.
+- New BaT listing skipped: 1969 Corvette convertible L71 427/435 4-speed (another L71 convertible sold for $86,000 on Dec 23).
+- Skipped on eBay: 1969 Camaro Z11 pace car tribute convertible, $49,999 (Huntington Station NY); the seller calls it a "driver car at best" waiting for a new owner to "button it up", so unfinished. JL8 four-wheel-disc 1969 Camaro (Bee Spring KY), $500 bid with reserve, title "other"; JL8 cars are collector pieces. 1969 Camaro on a 2001 Camaro chassis, $74,900 (MGM, Addison IL); a rebody that has been listed for a while. 1969 Charger R/T SE bare body, $10,000 (Taneyville MO). 1969 Mustang fastback roller, $48,990 (Morgan Hill CA).
+- Repeats skipped on eBay: Duffy's red 5.3L 4-speed Camaro ($5,000 opening, reserve), American Steel Classics $39,500 Challenger, Street Dreams $49,500 Mustang convertible, Skyway $63,197 Camaro.
+- ClassicCars.com: no new priced listings for any of the seven cars since Dec 24.
+- Golf carts: no new lifted six-seater met all four requirements. Verdi Malibu S6 $11,999 (Edwardsville IL) has CarPlay and a 6" lift but leaf springs; SIVO Edge 6 (TX) lists no price or CarPlay; Dach Apollo 4+2 still $14,580.
