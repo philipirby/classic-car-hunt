@@ -158,3 +158,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Repeats skipped on eBay: Duffy's red 5.3L 4-speed Camaro ($5,000 opening, reserve), American Steel Classics $39,500 Challenger, Street Dreams $49,500 Mustang convertible, Skyway $63,197 Camaro.
 - ClassicCars.com: no new priced listings for any of the seven cars since Dec 24.
 - Golf carts: no new lifted six-seater met all four requirements. Verdi Malibu S6 $11,999 (Edwardsville IL) has CarPlay and a 6" lift but leaf springs; SIVO Edge 6 (TX) lists no price or CarPlay; Dach Apollo 4+2 still $14,580.
+
+## 2026-12-26 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT: no auctions closed on Dec 25, and no 1969 or 1970 target cars among the new 1960s listings.
+- eBay results: the Pompano Beach numbers-matching 383 1969 Charger ended Dec 25 at $51,100 with 33 bids, reserve not met, no sale.
+- 1969 Corvette asks: $34,995 (350 coupe, FL), $45,000 (427 convertible, FL), $49,900 (427 4-speed coupe, AZ). Autotrader Classics copy from Dec 20: private-seller 427 4-speed coupe, described as numbers matching and original, $60,000 (Davidson NC); listing date unknown, so not added.
+- Skipped: Gearhead Classics red 427 1969 Corvette coupe, $49,999 (Sherman TX, CC-2080149; on eBay too). Engine swap, true mileage unknown, horn, wipers and radio not working, for sale since June. S-code Mach 1 at $74,900 (CC-2143995, Cadillac MI broker): Marti Report, but placeholder VIN, current engine not named and no condition write-up. Black 1969 Camaro, $21,500 (Vincennes IN), the seller calls it a project.
+- Repeats skipped on eBay: four American Steel Classics Chargers ($38.5k to $48.5k, new ids 86026xxxxxxx), the Ocoee X77 Z/28 ($17,994 opening, reserve), an SS tribute Camaro opening at $1,000 (item 940195114732, matches the Streetside pattern; page not opened).
+- ClassicCars.com: no new priced listings in range for any of the seven cars since Dec 24. New ones over the ceiling: 1969 Charger $119,000 (TX), 1970 Challenger $93,140 (GR Auto Gallery).
+- Golf carts: no new lifted six-seater met all four requirements. Dach Apollo 4+2 $13,980 and $14,580, front independent suspension only.
