@@ -167,3 +167,12 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Repeats skipped on eBay: four American Steel Classics Chargers ($38.5k to $48.5k, new ids 86026xxxxxxx), the Ocoee X77 Z/28 ($17,994 opening, reserve), an SS tribute Camaro opening at $1,000 (item 940195114732, matches the Streetside pattern; page not opened).
 - ClassicCars.com: no new priced listings in range for any of the seven cars since Dec 24. New ones over the ceiling: 1969 Charger $119,000 (TX), 1970 Challenger $93,140 (GR Auto Gallery).
 - Golf carts: no new lifted six-seater met all four requirements. Dach Apollo 4+2 $13,980 and $14,580, front independent suspension only.
+
+## 2026-12-27 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT Dec 26: 383-powered 1969 Camaro coupe 5-speed bid to $59,500, no sale. Supercharged LT4 1969 Camaro coupe bid to $71,500, no sale. Related: 1970 GTO hardtop bid to $31,000; 289-powered 1968 Mustang California Special 4-speed bid to $27,000; supercharged Coyote GT500E-style 1968 Mustang fastback sold $125,000.
+- No 1969 or 1970 target cars among the new BaT 1960s listings on Dec 26.
+- eBay relists of tracked cars, prices unchanged: Auburn MA maroon Camaro ($57,900), Grand Rapids Dover White Camaro ($63,900). The Cleves convertible (fifth relist, $10,100, 2 bids) and Ocoee SS convertible ($12,994 opening, no bids) are back with reserves.
+- Skipped on eBay: blue 383 1970 Challenger convertible from $5,000 (Streetside, Lutz FL), the tracked $69,495 car. Two cars shown with the 1970 Challenger alert are 1971s: Streetside's light blue R/T ($47,495, Lithia Springs GA) and a green 440 convertible (Clarkston MI).
+- GTO asks on Autotrader Classics (undated copies, so not added): $45,000 (Boerne TX, 64,656 miles), $59,000 (Glendale CA, 90,000 miles). The frame-off restored Liberty Blue convertible at GR Auto Gallery asks $75,900, just over the ceiling.
+- ClassicCars.com: no new priced listings in range for any of the seven cars since Dec 24.
+- Golf carts: no new lifted six-seater met all four requirements. Verdi Aspen S6 $9,795 (Clearfield UT) has CarPlay and a 6" lift but rear leaf springs; ActivEV Pulse 6 lifted $13,995 (VA), Atlas 6 lifted $16,995 and Dach Apollo 4+2 $14,580 unchanged.
