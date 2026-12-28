@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:48:12Z",
+  "updated": "2026-12-28T14:47:55Z",
   "listings": [
     {
       "found": "2026-12-08",
@@ -57,13 +57,13 @@
       "search": "dart-69",
       "year": 1969,
       "title": "1969 Dodge Dart GTS Tribute 318 Automatic",
-      "price": 32900,
+      "price": 31900,
       "price_type": "asking",
       "source": "ClassicCars.com",
       "location": "Nashville, IL",
       "grade": "Restored driver",
       "score": "MATCH",
-      "notes": "Dealer says excellent paint, super solid body, new interior, runs and drives great. Price cut to $32,900 (was $33,900) as of 2026-12-16.",
+      "notes": "Dealer says excellent paint, super solid body, new interior, runs and drives great. Price cut to $32,900 (was $33,900) as of 2026-12-16. Cut again to $31,900 (seen 2026-12-28).",
       "red_flags": "GTS tribute. Title and restoration history not stated; priced above the usual Dart sale.",
       "ends": "",
       "status": "active",
@@ -862,11 +862,11 @@
       "location": "Fountain Hills, AZ",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Buy It Now $55,495 or Best Offer, dealer listing. VIN 9R02H169124 decodes as a 1969 SportsRoof with the 351-2V H-code. 84,536 miles. About 16% under the lowest Mach 1 ask in comps ($65.9k). Relisted Dec 23 (now 407451277559), same price.",
+      "notes": "Buy It Now $55,495 or Best Offer, dealer listing. VIN 9R02H169124 decodes as a 1969 SportsRoof with the 351-2V H-code. 84,536 miles. About 16% under the lowest Mach 1 ask in comps ($65.9k). Relisted Dec 23 (now 407451277559), same price. Relisted Dec 28 as item 407460562406, same VIN and price.",
       "red_flags": "Condition not verified: seller description did not load. Seller joined Jan 2026 with only 2 ratings. Title status unspecified.",
       "ends": "",
       "status": "active",
-      "url": "https://www.ebay.com/itm/407451277559"
+      "url": "https://www.ebay.com/itm/407460562406"
     },
     {
       "found": "2026-12-18",
@@ -879,11 +879,11 @@
       "location": "Los Angeles, CA",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Beverly Hills Car Club, $24,750 or Best Offer on eBay and the same price on Hemmings (Hemmings alert). VIN 9F03F187688 is a real 1969 convertible with the 302. About 22% under the $31.75k 1969 convertible sale in comps. Relisted Dec 23 (now 227674554033), same price; also on ClassicCars.com (CC-2145524).",
+      "notes": "Beverly Hills Car Club, $24,750 or Best Offer on eBay and the same price on Hemmings (Hemmings alert). VIN 9F03F187688 is a real 1969 convertible with the 302. About 22% under the $31.75k 1969 convertible sale in comps. Relisted Dec 23 (now 227674554033), same price; also on ClassicCars.com (CC-2145524). Relisted Dec 28 as item 227681497223, same VIN and price.",
       "red_flags": "Condition not verified: seller description did not load, odometer shown as 0, title unspecified. Beverly Hills Car Club sells as-is and mostly unrestored cars, so expect a project until photos say otherwise.",
       "ends": "",
       "status": "active",
-      "url": "https://www.ebay.com/itm/227674554033"
+      "url": "https://www.ebay.com/itm/227681497223"
     },
     {
       "found": "2026-12-18",
@@ -958,13 +958,13 @@
       "search": "camaro-69",
       "year": 1969,
       "title": "1969 Chevrolet Camaro convertible 383, 700R4 (fifth relist)",
-      "price": 10100,
+      "price": 22050,
       "price_type": "current bid",
       "source": "eBay Motors (email alert)",
       "location": "Cleves, OH",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Second relist of the Cleves convertible: auction at $10,100 with 3 bids, reserve not met, ends about Dec 20. The first relist bid to $48,050 on Dec 17 without meeting the reserve, so the reserve sits above that, likely $55k to $62k, still under the $65k ceiling. 383, 700R4 overdrive, power steering and brakes, buckets and console, clean title; seller dpfaff400 (dealer, 100%, since 2000). VIN prefix 124679 is a real V8 convertible. Relisted again Dec 20 (now 198881503901), $8,900 with 2 bids. At $22,400 with 13 bids on Dec 23. Update 2026-12-24: relisted again as item 198887716778 (was 198881503901), $27,100 with 7 bids, reserve not met. At $27,700 with 8 bids late Dec 25, reserve not met, closing Dec 26. Update 2026-12-27: relisted again as item 198893671310, $10,100 with 2 bids, reserve not met; it was last seen at $27,700 in the previous auction.",
+      "notes": "Second relist of the Cleves convertible: auction at $10,100 with 3 bids, reserve not met, ends about Dec 20. The first relist bid to $48,050 on Dec 17 without meeting the reserve, so the reserve sits above that, likely $55k to $62k, still under the $65k ceiling. 383, 700R4 overdrive, power steering and brakes, buckets and console, clean title; seller dpfaff400 (dealer, 100%, since 2000). VIN prefix 124679 is a real V8 convertible. Relisted again Dec 20 (now 198881503901), $8,900 with 2 bids. At $22,400 with 13 bids on Dec 23. Update 2026-12-24: relisted again as item 198887716778 (was 198881503901), $27,100 with 7 bids, reserve not met. At $27,700 with 8 bids late Dec 25, reserve not met, closing Dec 26. Update 2026-12-27: relisted again as item 198893671310, $10,100 with 2 bids, reserve not met; it was last seen at $27,700 in the previous auction. At $22,050 with 5 bids on Dec 28, reserve not met.",
       "red_flags": "Condition not verified: seller description did not load. Only a partial VIN shown. Reserve unknown.",
       "ends": "2026-12-29 (approx)",
       "status": "active",
@@ -998,11 +998,11 @@
       "location": "Wilson, OK",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Red Line Muscle Cars (100% feedback, 293 sold), $45,000 or Best Offer. 327/210, 3-speed manual, clean title, real VIN 124379N506761. Base coupe at the low end of the $44k to $50k driver band. Relisted Dec 21 under a new eBay id at the same $45,000. Relisted again by Dec 25 as eBay item 206790166525, same VIN and $45,000.",
+      "notes": "Red Line Muscle Cars (100% feedback, 293 sold), $45,000 or Best Offer. 327/210, 3-speed manual, clean title, real VIN 124379N506761. Base coupe at the low end of the $44k to $50k driver band. Relisted Dec 21 under a new eBay id at the same $45,000. Relisted again by Dec 25 as eBay item 206790166525, same VIN and $45,000. Relisted Dec 28 as item 206795539504, same VIN and price.",
       "red_flags": "Condition not verified: seller description did not load. Mileage shown as 12,345 (placeholder). Listing ends in about 2 days, so it may be a relist.",
-      "ends": "2026-12-28 (approx)",
+      "ends": "2026-12-31 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/206790166525"
+      "url": "https://www.ebay.com/itm/206795539504"
     },
     {
       "found": "2026-12-19",
@@ -1043,17 +1043,17 @@
       "search": "camaro-69",
       "year": 1969,
       "title": "1969 Chevrolet Camaro coupe, Z/28 trim, 350 automatic, black",
-      "price": 25775,
+      "price": 20100,
       "price_type": "current bid",
       "source": "eBay Motors (email alert)",
       "location": "Cleves, OH",
       "grade": "Unclear",
       "score": "MATCH",
-      "notes": "Auction by dpfaff400 (100% feedback), reserve not met at $8,800 with 1 bid. 350, automatic, PS, power disc brakes, buckets and console, 88k miles, clean title, VIN 124379N554207. Seller calls it solid and straight. Expected finish for a base 350 coupe driver: about $35k to $45k, under the ceiling. At $29,369 with 17 bids on Dec 21. The first auction ended Dec 21 at $35,700 with 38 bids, reserve not met. Relisted at $8,800 with 1 bid, so the reserve sits above $35,700. VIN 124379N554207. At $9,800 with 2 bids on Dec 23. At $35,700 with 13 bids on Dec 24, reserve not met, closing that day. Dec 24 auction ended without a sale and the car was relisted at $8,800, no bids, reserve not met (same VIN). Third auction; the reserve is above $35,700. At $25,775 with 5 bids on Dec 26.",
+      "notes": "Auction by dpfaff400 (100% feedback), reserve not met at $8,800 with 1 bid. 350, automatic, PS, power disc brakes, buckets and console, 88k miles, clean title, VIN 124379N554207. Seller calls it solid and straight. Expected finish for a base 350 coupe driver: about $35k to $45k, under the ceiling. At $29,369 with 17 bids on Dec 21. The first auction ended Dec 21 at $35,700 with 38 bids, reserve not met. Relisted at $8,800 with 1 bid, so the reserve sits above $35,700. VIN 124379N554207. At $9,800 with 2 bids on Dec 23. At $35,700 with 13 bids on Dec 24, reserve not met, closing that day. Dec 24 auction ended without a sale and the car was relisted at $8,800, no bids, reserve not met (same VIN). Third auction; the reserve is above $35,700. At $25,775 with 5 bids on Dec 26. Update 2026-12-28: relisted again as item 198895953657 (same VIN), $20,100 with 13 bids, reserve not met.",
       "red_flags": "Condition not verified: seller description did not load. Z/28 trim only, not a real Z/28. Same seller relisted a 1969 Camaro convertible three times this month; check whether the reserve is realistic.",
-      "ends": "2026-12-27 (approx)",
+      "ends": "2026-12-30 (approx)",
       "status": "active",
-      "url": "https://www.ebay.com/itm/198890016342"
+      "url": "https://www.ebay.com/itm/198895953657"
     },
     {
       "found": "2026-12-19",
@@ -1768,6 +1768,23 @@
       "ends": "",
       "status": "active",
       "url": "https://www.ebay.com/itm/267868570298"
+    },
+    {
+      "found": "2026-12-28",
+      "search": "corvette-69",
+      "year": 1969,
+      "title": "1969 Chevrolet Corvette Stingray T-top coupe, 383 stroker 4-speed, dark green",
+      "price": 31500,
+      "price_type": "asking",
+      "source": "ClassicCars.com",
+      "location": "Centerville, IN",
+      "grade": "Restored driver",
+      "score": "MATCH",
+      "notes": "RodHouse Customs. Listed as fully restored with very good exterior and clear title. Rebuilt 383 with Holley Sniper fuel injection, headers, 4-speed, new tires, black interior. In the $30k to $40k band for driver coupes.",
+      "red_flags": "No VIN listed and mileage shown as 99,999 (placeholder). Engine is not original. Restoration is the seller's claim with no detail on who did it or when; ask for photos and receipts. The write-up mentions factory A/C equipment but not whether it works.",
+      "ends": "",
+      "status": "active",
+      "url": "https://classiccars.com/listings/view/2147329/1969-chevrolet-corvette-for-sale-in-centerville-indiana-47330"
     }
   ]
 }

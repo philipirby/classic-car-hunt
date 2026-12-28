@@ -176,3 +176,11 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - GTO asks on Autotrader Classics (undated copies, so not added): $45,000 (Boerne TX, 64,656 miles), $59,000 (Glendale CA, 90,000 miles). The frame-off restored Liberty Blue convertible at GR Auto Gallery asks $75,900, just over the ceiling.
 - ClassicCars.com: no new priced listings in range for any of the seven cars since Dec 24.
 - Golf carts: no new lifted six-seater met all four requirements. Verdi Aspen S6 $9,795 (Clearfield UT) has CarPlay and a 6" lift but rear leaf springs; ActivEV Pulse 6 lifted $13,995 (VA), Atlas 6 lifted $16,995 and Dach Apollo 4+2 $14,580 unchanged.
+
+## 2026-12-28 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT: no auctions closed on Dec 27, and no 1969 or 1970 target cars among the new 1960s listings.
+- 1969 Corvette asks: $31,500 for a restored 383 4-speed T-top coupe (RodHouse Customs, Centerville IN), inside the $30k to $40k driver band.
+- Price cut: the Nashville IL Dart GTS tribute is down to $31,900 (was $33,900, then $32,900).
+- eBay relists of tracked cars: Wilson OK 327 Camaro ($45,000), Fountain Hills Mach 1 ($55,495), Beverly Hills Car Club Mustang convertible ($24,750), Cleves black Camaro coupe ($20,100, 13 bids, reserve not met). The Cleves convertible is at $22,050 with 5 bids, reserve not met.
+- Skipped on eBay: RodHouse's supercharged 496 pro street 1969 Camaro, $35,000 opening with a reserve; the same dealer listed a matching car at $125,000 on ClassicCars.com (CC-2093941). Classic Auto Mall's satin black LS Camaro ($45,000) is the unfinished project noted Dec 22. Three auctions opening at $40,200, $61,800 and $62,400 match the Gateway repeats, and a $36,800 ask matches the earlier drag car; those four pages were not opened.
+- Golf carts: no new lifted six-seater met all four requirements. Denago Rover XXL lifted $11,995 (Grapevine TX) has CarPlay, but the listing does not describe the rear suspension.
