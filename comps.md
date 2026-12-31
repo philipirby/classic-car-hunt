@@ -203,3 +203,14 @@ Dealer asking prices seen 2026-12-08; no sold prices found yet. Lifted 6-seaters
 - Skipped on eBay: 1969 Corvette 4-speed project at $6,999 (Huntington Station NY). Repeats: Cheswick PA 302 Camaro ($99,995 Buy It Now), Classic Auto Mall's LS Camaro ($45,000), and by title or price only, pages not opened: Mesa RS convertible, Streetside's 383 Challenger convertible and supercharged Hemi Charger, Gateway's $62,400 Camaro, a $73,900 Charger that matches the skipped GR Auto Gallery car.
 - ClassicCars.com: apart from the Streetside Corvette, no new priced listings in range for any of the seven cars since Dec 28.
 - Golf carts: no new lifted six-seater met all four requirements. SIVO Edge 6 (TX) has rear coil springs but lists no price or CarPlay; ActivEV Pulse 6 lifted $13,995 (VA) and E-Z-GO Express 6 $13,624 (OH, leaf springs) unchanged.
+
+## 2026-12-31 results and asks (BaT email, eBay alerts, ClassicCars.com)
+- BaT Dec 30: 1969 Shelby GT500 fastback, no reserve, sold $112,500 (not comparable to a driver). Related: 1967 Shelby GT500 sold $180,600; Coyote-powered 1965 Mustang fastback bid to $82,500; 1966 Mustang retractable hardtop 289 sold $61,234.
+- No 1969 or 1970 target cars among the new BaT 1960s listings on Dec 30.
+- eBay results: the Circleville OH white Camaro coupe ended Dec 30 at $9,705 with 20 bids, reserve not met. The Cleves black Camaro coupe went unsold again (last seen at $40,988) and is relisted at $8,800.
+- 1969 Corvette asks: $59,500 for a 427 coupe with a replacement engine (Auburn IN; same ask since early November). GR Auto Gallery's 401 convertible, asking $28,140, is marked sold on ClassicCars.com.
+- Price cut: the Laguna Beach SS 350 Camaro is at $57,080 (was $60,080).
+- Skipped: 1969 Camaro automatic, black with white interior, $46,980 (Indio CA, CC-2148365), already marked sale pending with no condition write-up. 1970 Challenger 318 on eBay (Springfield OR), a project car. Streetside's L36 427 Corvette opening at $1,000 matches the earlier repeat; page not opened. Two cars shown with the 1969 Camaro alert are other years: a red 327 ($42,901, Largo FL) is a 1968 and a red/gray 350 ($54,900, New Braunfels TX) is a 1970.
+- Streetside's silver Corvette convertible (CC-2147924, $60,495) still says "details coming soon"; not added.
+- ClassicCars.com: apart from the Indio Camaro, no new priced listings in range on the newest-first pages for any of the seven cars since Dec 30.
+- Golf carts: no new lifted six-seater met all four requirements. Dach Apollo 4+2 $14,580 (CarPlay, independent front only); SIVO Edge 6 (TX) still shows no price or CarPlay.
